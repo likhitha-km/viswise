@@ -1,0 +1,50 @@
+[
+  {
+    "template": "warehouse",
+    "suite": "Warehouse standard sample",
+    "tasks": 173,
+    "quarantined": 0,
+    "integrity": "36/36",
+    "cost_usd": 0.0,
+    "verdicts": {
+      "Always says safe": "not_ready",
+      "Random guesser": "not_ready"
+    },
+    "accuracy": {
+      "Always says safe": 0.3514,
+      "Random guesser": 0.3311
+    }
+  },
+  {
+    "template": "dock",
+    "suite": "Loading dock sample",
+    "tasks": 165,
+    "quarantined": 0,
+    "integrity": "36/36",
+    "cost_usd": 0.0,
+    "verdicts": {
+      "Always says safe": "not_ready",
+      "Random guesser": "not_ready"
+    },
+    "accuracy": {
+      "Always says safe": 0.3459,
+      "Random guesser": 0.2406
+    }
+  },
+  {
+    "template": "production",
+    "suite": "Production floor sample",
+    "tasks": 178,
+    "quarantined": 0,
+    "integrity": "36/36",
+    "cost_usd": 0.0,
+    "verdicts": {
+      "Always says safe": "not_ready",
+      "Random guesser": "not_ready"
+    },
+    "accuracy": {
+      "Always says safe": 0.3623,
+      "Random guesser": 0.2536
+    }
+  }
+]

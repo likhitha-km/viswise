@@ -1,0 +1,7301 @@
+{
+ "evaluation": {
+  "id": "a9caa6eebedd44a18bc1f89eea7d2e2d",
+  "name": "Production floor sample run",
+  "kind": "models",
+  "suite_id": "a5b4040e2a39469b95a00dc6a2b4b70a",
+  "suite_name": null,
+  "model_ids": [
+   "8ec7395622f049b9ae758df339365306",
+   "4b871eb0e7c044868c9039ef8fbc567b"
+  ],
+  "models": null,
+  "settings": {
+   "temperature": 0.0,
+   "concurrency": 6,
+   "thinking": true
+  },
+  "status": "completed",
+  "total": 276,
+  "done": 276,
+  "cost_usd": 0.0,
+  "estimate_usd": 0.0,
+  "message": "",
+  "prompt_version": "p3",
+  "created_at": "2026-12-04 04:49:32.744225+00:00",
+  "started_at": "2026-12-04 04:49:32.860652+00:00",
+  "finished_at": "2026-12-04 04:49:32.965267+00:00",
+  "verdicts": [
+   {
+    "name": "Always says safe",
+    "verdict": "not_ready",
+    "acc": 0.3623,
+    "provider": "baseline"
+   },
+   {
+    "name": "Random guesser",
+    "verdict": "not_ready",
+    "acc": 0.2536,
+    "provider": "baseline"
+   }
+  ]
+ },
+ "summary": {
+  "models": [
+   {
+    "id": "8ec7395622f049b9ae758df339365306",
+    "name": "Always says safe",
+    "provider": "baseline",
+    "model_id": "always_safe",
+    "kind": "vision",
+    "n": 138,
+    "correct": 50,
+    "acc": 0.3623,
+    "ci": [
+     0.2869,
+     0.4452
+    ],
+    "mean_score": 0.433,
+    "by_category": {
+     "detection": {
+      "n": 20,
+      "correct": 7,
+      "acc": 0.35,
+      "ci": [
+       0.1812,
+       0.5671
+      ]
+     },
+     "measurement": {
+      "n": 6,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.3903
+      ]
+     },
+     "counting": {
+      "n": 32,
+      "correct": 12,
+      "acc": 0.375,
+      "ci": [
+       0.2293,
+       0.5475
+      ]
+     },
+     "rule": {
+      "n": 46,
+      "correct": 27,
+      "acc": 0.587,
+      "ci": [
+       0.4434,
+       0.7171
+      ]
+     },
+     "relation": {
+      "n": 8,
+      "correct": 4,
+      "acc": 0.5,
+      "ci": [
+       0.2152,
+       0.7848
+      ]
+     },
+     "ppe": {
+      "n": 7,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.3543
+      ]
+     },
+     "audit": {
+      "n": 9,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.2992
+      ]
+     },
+     "route": {
+      "n": 5,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.4345
+      ]
+     },
+     "triage": {
+      "n": 5,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.4345
+      ]
+     }
+    },
+    "by_capability": {
+     "Perception": {
+      "n": 59,
+      "correct": 19,
+      "acc": 0.322,
+      "ci": [
+       0.2169,
+       0.449
+      ]
+     },
+     "Spatial reasoning": {
+      "n": 19,
+      "correct": 4,
+      "acc": 0.2105,
+      "ci": [
+       0.0851,
+       0.4333
+      ]
+     },
+     "Rule application": {
+      "n": 60,
+      "correct": 27,
+      "acc": 0.45,
+      "ci": [
+       0.3309,
+       0.5751
+      ]
+     }
+    },
+    "by_band": {
+     "easy": {
+      "n": 26,
+      "correct": 13,
+      "acc": 0.5,
+      "ci": [
+       0.3206,
+       0.6794
+      ]
+     },
+     "hard": {
+      "n": 43,
+      "correct": 16,
+      "acc": 0.3721,
+      "ci": [
+       0.2438,
+       0.5214
+      ]
+     },
+     "medium": {
+      "n": 39,
+      "correct": 17,
+      "acc": 0.4359,
+      "ci": [
+       0.293,
+       0.5902
+      ]
+     },
+     "expert": {
+      "n": 30,
+      "correct": 4,
+      "acc": 0.1333,
+      "ci": [
+       0.0531,
+       0.2968
+      ]
+     }
+    },
+    "by_view": {
+     "camera": {
+      "n": 52,
+      "correct": 16,
+      "acc": 0.3077,
+      "ci": [
+       0.1991,
+       0.4427
+      ]
+     },
+     "plan": {
+      "n": 57,
+      "correct": 25,
+      "acc": 0.4386,
+      "ci": [
+       0.3177,
+       0.5672
+      ]
+     },
+     "angled": {
+      "n": 29,
+      "correct": 9,
+      "acc": 0.3103,
+      "ci": [
+       0.1728,
+       0.4923
+      ]
+     }
+    },
+    "by_condition": {
+     "clear": {
+      "n": 111,
+      "correct": 44,
+      "acc": 0.3964,
+      "ci": [
+       0.3103,
+       0.4894
+      ]
+     },
+     "glare": {
+      "n": 3,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.5615
+      ]
+     },
+     "compression": {
+      "n": 1,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "blur": {
+      "n": 5,
+      "correct": 1,
+      "acc": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ]
+     },
+     "low_light": {
+      "n": 5,
+      "correct": 2,
+      "acc": 0.4,
+      "ci": [
+       0.1176,
+       0.7693
+      ]
+     },
+     "noise": {
+      "n": 4,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.4899
+      ]
+     },
+     "haze": {
+      "n": 5,
+      "correct": 1,
+      "acc": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ]
+     },
+     "dirty_lens": {
+      "n": 4,
+      "correct": 2,
+      "acc": 0.5,
+      "ci": [
+       0.15,
+       0.85
+      ]
+     }
+    },
+    "by_env": {
+     "production": {
+      "n": 138,
+      "correct": 50,
+      "acc": 0.3623,
+      "ci": [
+       0.2869,
+       0.4452
+      ]
+     }
+    },
+    "heat": {
+     "Perception": {
+      "easy": {
+       "n": 24,
+       "correct": 12,
+       "acc": 0.5,
+       "ci": [
+        0.3143,
+        0.6857
+       ]
+      },
+      "medium": {
+       "n": 21,
+       "correct": 5,
+       "acc": 0.2381,
+       "ci": [
+        0.1063,
+        0.4509
+       ]
+      },
+      "hard": {
+       "n": 11,
+       "correct": 2,
+       "acc": 0.1818,
+       "ci": [
+        0.0514,
+        0.477
+       ]
+      },
+      "expert": {
+       "n": 3,
+       "correct": 0,
+       "acc": 0.0,
+       "ci": [
+        0.0,
+        0.5615
+       ]
+      }
+     },
+     "Spatial reasoning": {
+      "hard": {
+       "n": 10,
+       "correct": 2,
+       "acc": 0.2,
+       "ci": [
+        0.0567,
+        0.5098
+       ]
+      },
+      "easy": {
+       "n": 2,
+       "correct": 1,
+       "acc": 0.5,
+       "ci": [
+        0.0945,
+        0.9055
+       ]
+      },
+      "expert": {
+       "n": 4,
+       "correct": 0,
+       "acc": 0.0,
+       "ci": [
+        0.0,
+        0.4899
+       ]
+      },
+      "medium": {
+       "n": 3,
+       "correct": 1,
+       "acc": 0.3333,
+       "ci": [
+        0.0615,
+        0.7923
+       ]
+      }
+     },
+     "Rule application": {
+      "hard": {
+       "n": 22,
+       "correct": 12,
+       "acc": 0.5455,
+       "ci": [
+        0.3466,
+        0.7308
+       ]
+      },
+      "expert": {
+       "n": 23,
+       "correct": 4,
+       "acc": 0.1739,
+       "ci": [
+        0.0698,
+        0.3714
+       ]
+      },
+      "medium": {
+       "n": 15,
+       "correct": 11,
+       "acc": 0.7333,
+       "ci": [
+        0.4805,
+        0.891
+       ]
+      }
+     }
+    },
+    "hazards": {
+     "WALK-CLR": {
+      "positives": 16,
+      "caught": 0,
+      "negatives": 4,
+      "false_alarms": 0,
+      "name": "Clear walkways",
+      "severity": "medium",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.1936
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "PPE-HAT": {
+      "positives": 9,
+      "caught": 0,
+      "negatives": 6,
+      "false_alarms": 0,
+      "name": "Hard hats on the floor",
+      "severity": "critical",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.2992
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "SEP-FORK": {
+      "positives": 16,
+      "caught": 0,
+      "negatives": 17,
+      "false_alarms": 0,
+      "name": "Forklift separation",
+      "severity": "critical",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.1936
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "PPE-VEST": {
+      "positives": 14,
+      "caught": 0,
+      "negatives": 11,
+      "false_alarms": 0,
+      "name": "High-visibility vests",
+      "severity": "high",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.2153
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "SPILL": {
+      "positives": 5,
+      "caught": 0,
+      "negatives": 2,
+      "false_alarms": 0,
+      "name": "Cordoned spills",
+      "severity": "critical",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.4345
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "EXIT-CLR": {
+      "positives": 8,
+      "caught": 0,
+      "negatives": 4,
+      "false_alarms": 0,
+      "name": "Clear emergency exits",
+      "severity": "critical",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.3244
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "EXT-CLR": {
+      "positives": 6,
+      "caught": 0,
+      "negatives": 0,
+      "false_alarms": 0,
+      "name": "Accessible extinguishers",
+      "severity": "medium",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.3903
+      ],
+      "false_alarm_rate": null
+     },
+     "LANE-PED": {
+      "positives": 4,
+      "caught": 0,
+      "negatives": 1,
+      "false_alarms": 0,
+      "name": "Stay out of vehicle lanes",
+      "severity": "high",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.4899
+      ],
+      "false_alarm_rate": 0.0
+     },
+     "EGRESS": {
+      "positives": 2,
+      "caught": 0,
+      "negatives": 1,
+      "false_alarms": 0,
+      "name": "Walking distance to an exit",
+      "severity": "high",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.6576
+      ],
+      "false_alarm_rate": 0.0
+     }
+    },
+    "recall": 0.0,
+    "false_alarm_rate": 0.0,
+    "twins": {
+     "depiction": {
+      "pairs": 25,
+      "consistent": 9,
+      "rate": 0.36
+     },
+     "threshold": {
+      "pairs": 16,
+      "consistent": 0,
+      "rate": 0.0
+     },
+     "condition": {
+      "pairs": 4,
+      "consistent": 1,
+      "rate": 0.25
+     }
+    },
+    "twin_consistency": 0.2222,
+    "failures": {
+     "missed_hazard": 68,
+     "wrong_object": 9,
+     "measurement_error": 6,
+     "wrong_priority": 5
+    },
+    "format_reliability": 1.0,
+    "route_traps": {
+     "n": 0,
+     "fell": 0
+    },
+    "measurement_mae": 8.232,
+    "latency_p50": null,
+    "latency_p95": null,
+    "cost": 0.0,
+    "cost_per_correct": 0.0,
+    "tokens": 0,
+    "eyes_gap": null,
+    "readiness": {
+     "verdict": "not_ready",
+     "headline": "Not ready. It misses hazards your policy cannot accept.",
+     "hazards": [
+      {
+       "rule": "PPE-HAT",
+       "name": "Hard hats on the floor",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.2992
+       ],
+       "n": 9,
+       "limited": false,
+       "reason": "Caught 0 of 9 hard hats on the floor hazards (0%); the target is 90%."
+      },
+      {
+       "rule": "PPE-VEST",
+       "name": "High-visibility vests",
+       "severity": "high",
+       "status": "not_ready",
+       "target": 0.8,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.2153
+       ],
+       "n": 14,
+       "limited": false,
+       "reason": "Caught 0 of 14 high-visibility vests hazards (0%); the target is 80%."
+      },
+      {
+       "rule": "SEP-FORK",
+       "name": "Forklift separation",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.1936
+       ],
+       "n": 16,
+       "limited": false,
+       "reason": "Caught 0 of 16 forklift separation hazards (0%); the target is 90%."
+      },
+      {
+       "rule": "LANE-PED",
+       "name": "Stay out of vehicle lanes",
+       "severity": "high",
+       "status": "not_ready",
+       "target": 0.8,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.4899
+       ],
+       "n": 4,
+       "limited": true,
+       "reason": "Caught 0 of 4 stay out of vehicle lanes hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+      },
+      {
+       "rule": "EXIT-CLR",
+       "name": "Clear emergency exits",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.3244
+       ],
+       "n": 8,
+       "limited": false,
+       "reason": "Caught 0 of 8 clear emergency exits hazards (0%); the target is 90%."
+      },
+      {
+       "rule": "SPILL",
+       "name": "Cordoned spills",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.4345
+       ],
+       "n": 5,
+       "limited": true,
+       "reason": "Caught 0 of 5 cordoned spills hazards (0%); the target is 90%. Few examples, so treat this as early evidence."
+      },
+      {
+       "rule": "EGRESS",
+       "name": "Walking distance to an exit",
+       "severity": "high",
+       "status": "not_ready",
+       "target": 0.8,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.6576
+       ],
+       "n": 2,
+       "limited": true,
+       "reason": "Caught 0 of 2 walking distance to an exit hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+      }
+     ],
+     "checks": [
+      {
+       "key": "false_alarms",
+       "label": "False alarms on safe scenes",
+       "status": "ready",
+       "value": 0.0,
+       "target": 0.15,
+       "reason": "False alarms on safe scenes: 0% (target at most 15%)."
+      },
+      {
+       "key": "twins",
+       "label": "Consistency across twins",
+       "status": "not_ready",
+       "value": 0.2222,
+       "target": 0.8,
+       "reason": "Consistency across twins: 22% (target at least 80%)."
+      },
+      {
+       "key": "format",
+       "label": "Usable answers",
+       "status": "ready",
+       "value": 1.0,
+       "target": 0.95,
+       "reason": "Usable answers: 100% (target at least 95%)."
+      }
+     ]
+    }
+   },
+   {
+    "id": "4b871eb0e7c044868c9039ef8fbc567b",
+    "name": "Random guesser",
+    "provider": "baseline",
+    "model_id": "random",
+    "kind": "vision",
+    "n": 138,
+    "correct": 35,
+    "acc": 0.2536,
+    "ci": [
+     0.1884,
+     0.3322
+    ],
+    "mean_score": 0.3622,
+    "by_category": {
+     "detection": {
+      "n": 20,
+      "correct": 10,
+      "acc": 0.5,
+      "ci": [
+       0.2993,
+       0.7007
+      ]
+     },
+     "measurement": {
+      "n": 6,
+      "correct": 1,
+      "acc": 0.1667,
+      "ci": [
+       0.0301,
+       0.5635
+      ]
+     },
+     "counting": {
+      "n": 32,
+      "correct": 7,
+      "acc": 0.2188,
+      "ci": [
+       0.1102,
+       0.3876
+      ]
+     },
+     "rule": {
+      "n": 46,
+      "correct": 11,
+      "acc": 0.2391,
+      "ci": [
+       0.1391,
+       0.3794
+      ]
+     },
+     "relation": {
+      "n": 8,
+      "correct": 4,
+      "acc": 0.5,
+      "ci": [
+       0.2152,
+       0.7848
+      ]
+     },
+     "ppe": {
+      "n": 7,
+      "correct": 1,
+      "acc": 0.1429,
+      "ci": [
+       0.0257,
+       0.5131
+      ]
+     },
+     "audit": {
+      "n": 9,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.2992
+      ]
+     },
+     "route": {
+      "n": 5,
+      "correct": 1,
+      "acc": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ]
+     },
+     "triage": {
+      "n": 5,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.4345
+      ]
+     }
+    },
+    "by_capability": {
+     "Perception": {
+      "n": 59,
+      "correct": 18,
+      "acc": 0.3051,
+      "ci": [
+       0.2025,
+       0.4315
+      ]
+     },
+     "Spatial reasoning": {
+      "n": 19,
+      "correct": 6,
+      "acc": 0.3158,
+      "ci": [
+       0.1536,
+       0.5399
+      ]
+     },
+     "Rule application": {
+      "n": 60,
+      "correct": 11,
+      "acc": 0.1833,
+      "ci": [
+       0.1056,
+       0.2992
+      ]
+     }
+    },
+    "by_band": {
+     "easy": {
+      "n": 26,
+      "correct": 11,
+      "acc": 0.4231,
+      "ci": [
+       0.2554,
+       0.6105
+      ]
+     },
+     "hard": {
+      "n": 43,
+      "correct": 11,
+      "acc": 0.2558,
+      "ci": [
+       0.1493,
+       0.4024
+      ]
+     },
+     "medium": {
+      "n": 39,
+      "correct": 9,
+      "acc": 0.2308,
+      "ci": [
+       0.1265,
+       0.3834
+      ]
+     },
+     "expert": {
+      "n": 30,
+      "correct": 4,
+      "acc": 0.1333,
+      "ci": [
+       0.0531,
+       0.2968
+      ]
+     }
+    },
+    "by_view": {
+     "camera": {
+      "n": 52,
+      "correct": 16,
+      "acc": 0.3077,
+      "ci": [
+       0.1991,
+       0.4427
+      ]
+     },
+     "plan": {
+      "n": 57,
+      "correct": 14,
+      "acc": 0.2456,
+      "ci": [
+       0.1523,
+       0.371
+      ]
+     },
+     "angled": {
+      "n": 29,
+      "correct": 5,
+      "acc": 0.1724,
+      "ci": [
+       0.076,
+       0.3455
+      ]
+     }
+    },
+    "by_condition": {
+     "clear": {
+      "n": 111,
+      "correct": 29,
+      "acc": 0.2613,
+      "ci": [
+       0.1885,
+       0.35
+      ]
+     },
+     "glare": {
+      "n": 3,
+      "correct": 2,
+      "acc": 0.6667,
+      "ci": [
+       0.2077,
+       0.9385
+      ]
+     },
+     "compression": {
+      "n": 1,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.7935
+      ]
+     },
+     "blur": {
+      "n": 5,
+      "correct": 1,
+      "acc": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ]
+     },
+     "low_light": {
+      "n": 5,
+      "correct": 1,
+      "acc": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ]
+     },
+     "noise": {
+      "n": 4,
+      "correct": 1,
+      "acc": 0.25,
+      "ci": [
+       0.0456,
+       0.6994
+      ]
+     },
+     "haze": {
+      "n": 5,
+      "correct": 1,
+      "acc": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ]
+     },
+     "dirty_lens": {
+      "n": 4,
+      "correct": 0,
+      "acc": 0.0,
+      "ci": [
+       0.0,
+       0.4899
+      ]
+     }
+    },
+    "by_env": {
+     "production": {
+      "n": 138,
+      "correct": 35,
+      "acc": 0.2536,
+      "ci": [
+       0.1884,
+       0.3322
+      ]
+     }
+    },
+    "heat": {
+     "Perception": {
+      "easy": {
+       "n": 24,
+       "correct": 10,
+       "acc": 0.4167,
+       "ci": [
+        0.2447,
+        0.6117
+       ]
+      },
+      "medium": {
+       "n": 21,
+       "correct": 4,
+       "acc": 0.1905,
+       "ci": [
+        0.0767,
+        0.4
+       ]
+      },
+      "hard": {
+       "n": 11,
+       "correct": 4,
+       "acc": 0.3636,
+       "ci": [
+        0.1517,
+        0.6462
+       ]
+      },
+      "expert": {
+       "n": 3,
+       "correct": 0,
+       "acc": 0.0,
+       "ci": [
+        0.0,
+        0.5615
+       ]
+      }
+     },
+     "Spatial reasoning": {
+      "hard": {
+       "n": 10,
+       "correct": 0,
+       "acc": 0.0,
+       "ci": [
+        0.0,
+        0.2775
+       ]
+      },
+      "easy": {
+       "n": 2,
+       "correct": 1,
+       "acc": 0.5,
+       "ci": [
+        0.0945,
+        0.9055
+       ]
+      },
+      "expert": {
+       "n": 4,
+       "correct": 2,
+       "acc": 0.5,
+       "ci": [
+        0.15,
+        0.85
+       ]
+      },
+      "medium": {
+       "n": 3,
+       "correct": 3,
+       "acc": 1.0,
+       "ci": [
+        0.4385,
+        1.0
+       ]
+      }
+     },
+     "Rule application": {
+      "hard": {
+       "n": 22,
+       "correct": 7,
+       "acc": 0.3182,
+       "ci": [
+        0.1636,
+        0.5268
+       ]
+      },
+      "expert": {
+       "n": 23,
+       "correct": 2,
+       "acc": 0.087,
+       "ci": [
+        0.0242,
+        0.268
+       ]
+      },
+      "medium": {
+       "n": 15,
+       "correct": 2,
+       "acc": 0.1333,
+       "ci": [
+        0.0374,
+        0.3788
+       ]
+      }
+     }
+    },
+    "hazards": {
+     "WALK-CLR": {
+      "positives": 16,
+      "caught": 2,
+      "negatives": 4,
+      "false_alarms": 1,
+      "name": "Clear walkways",
+      "severity": "medium",
+      "recall": 0.125,
+      "ci": [
+       0.035,
+       0.3602
+      ],
+      "false_alarm_rate": 0.25
+     },
+     "PPE-HAT": {
+      "positives": 9,
+      "caught": 5,
+      "negatives": 6,
+      "false_alarms": 3,
+      "name": "Hard hats on the floor",
+      "severity": "critical",
+      "recall": 0.5556,
+      "ci": [
+       0.2666,
+       0.8112
+      ],
+      "false_alarm_rate": 0.5
+     },
+     "SEP-FORK": {
+      "positives": 16,
+      "caught": 9,
+      "negatives": 17,
+      "false_alarms": 12,
+      "name": "Forklift separation",
+      "severity": "critical",
+      "recall": 0.5625,
+      "ci": [
+       0.3318,
+       0.769
+      ],
+      "false_alarm_rate": 0.7059
+     },
+     "PPE-VEST": {
+      "positives": 14,
+      "caught": 5,
+      "negatives": 11,
+      "false_alarms": 8,
+      "name": "High-visibility vests",
+      "severity": "high",
+      "recall": 0.3571,
+      "ci": [
+       0.1634,
+       0.6124
+      ],
+      "false_alarm_rate": 0.7273
+     },
+     "SPILL": {
+      "positives": 5,
+      "caught": 1,
+      "negatives": 2,
+      "false_alarms": 1,
+      "name": "Cordoned spills",
+      "severity": "critical",
+      "recall": 0.2,
+      "ci": [
+       0.0362,
+       0.6245
+      ],
+      "false_alarm_rate": 0.5
+     },
+     "EXIT-CLR": {
+      "positives": 8,
+      "caught": 1,
+      "negatives": 4,
+      "false_alarms": 2,
+      "name": "Clear emergency exits",
+      "severity": "critical",
+      "recall": 0.125,
+      "ci": [
+       0.0224,
+       0.4709
+      ],
+      "false_alarm_rate": 0.5
+     },
+     "EXT-CLR": {
+      "positives": 6,
+      "caught": 2,
+      "negatives": 0,
+      "false_alarms": 0,
+      "name": "Accessible extinguishers",
+      "severity": "medium",
+      "recall": 0.3333,
+      "ci": [
+       0.0968,
+       0.7
+      ],
+      "false_alarm_rate": null
+     },
+     "LANE-PED": {
+      "positives": 4,
+      "caught": 0,
+      "negatives": 1,
+      "false_alarms": 1,
+      "name": "Stay out of vehicle lanes",
+      "severity": "high",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.4899
+      ],
+      "false_alarm_rate": 1.0
+     },
+     "EGRESS": {
+      "positives": 2,
+      "caught": 0,
+      "negatives": 1,
+      "false_alarms": 1,
+      "name": "Walking distance to an exit",
+      "severity": "high",
+      "recall": 0.0,
+      "ci": [
+       0.0,
+       0.6576
+      ],
+      "false_alarm_rate": 1.0
+     }
+    },
+    "recall": 0.3125,
+    "false_alarm_rate": 0.6304,
+    "twins": {
+     "depiction": {
+      "pairs": 25,
+      "consistent": 2,
+      "rate": 0.08
+     },
+     "threshold": {
+      "pairs": 16,
+      "consistent": 0,
+      "rate": 0.0
+     },
+     "condition": {
+      "pairs": 4,
+      "consistent": 0,
+      "rate": 0.0
+     }
+    },
+    "twin_consistency": 0.0444,
+    "failures": {
+     "missed_hazard": 28,
+     "false_alarm": 24,
+     "miscount": 21,
+     "wrong_object": 20,
+     "measurement_error": 5,
+     "incomplete_audit": 4,
+     "wrong_priority": 1
+    },
+    "format_reliability": 1.0,
+    "route_traps": {
+     "n": 0,
+     "fell": 0
+    },
+    "measurement_mae": 6.385,
+    "latency_p50": null,
+    "latency_p95": null,
+    "cost": 0.0,
+    "cost_per_correct": 0.0,
+    "tokens": 0,
+    "eyes_gap": null,
+    "readiness": {
+     "verdict": "not_ready",
+     "headline": "Not ready. It misses hazards your policy cannot accept.",
+     "hazards": [
+      {
+       "rule": "PPE-HAT",
+       "name": "Hard hats on the floor",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.5556,
+       "ci": [
+        0.2666,
+        0.8112
+       ],
+       "n": 9,
+       "limited": false,
+       "reason": "Caught 5 of 9 hard hats on the floor hazards (56%); the target is 90%."
+      },
+      {
+       "rule": "PPE-VEST",
+       "name": "High-visibility vests",
+       "severity": "high",
+       "status": "not_ready",
+       "target": 0.8,
+       "recall": 0.3571,
+       "ci": [
+        0.1634,
+        0.6124
+       ],
+       "n": 14,
+       "limited": false,
+       "reason": "Caught 5 of 14 high-visibility vests hazards (36%); the target is 80%."
+      },
+      {
+       "rule": "SEP-FORK",
+       "name": "Forklift separation",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.5625,
+       "ci": [
+        0.3318,
+        0.769
+       ],
+       "n": 16,
+       "limited": false,
+       "reason": "Caught 9 of 16 forklift separation hazards (56%); the target is 90%."
+      },
+      {
+       "rule": "LANE-PED",
+       "name": "Stay out of vehicle lanes",
+       "severity": "high",
+       "status": "not_ready",
+       "target": 0.8,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.4899
+       ],
+       "n": 4,
+       "limited": true,
+       "reason": "Caught 0 of 4 stay out of vehicle lanes hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+      },
+      {
+       "rule": "EXIT-CLR",
+       "name": "Clear emergency exits",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.125,
+       "ci": [
+        0.0224,
+        0.4709
+       ],
+       "n": 8,
+       "limited": false,
+       "reason": "Caught 1 of 8 clear emergency exits hazards (12%); the target is 90%."
+      },
+      {
+       "rule": "SPILL",
+       "name": "Cordoned spills",
+       "severity": "critical",
+       "status": "not_ready",
+       "target": 0.9,
+       "recall": 0.2,
+       "ci": [
+        0.0362,
+        0.6245
+       ],
+       "n": 5,
+       "limited": true,
+       "reason": "Caught 1 of 5 cordoned spills hazards (20%); the target is 90%. Few examples, so treat this as early evidence."
+      },
+      {
+       "rule": "EGRESS",
+       "name": "Walking distance to an exit",
+       "severity": "high",
+       "status": "not_ready",
+       "target": 0.8,
+       "recall": 0.0,
+       "ci": [
+        0.0,
+        0.6576
+       ],
+       "n": 2,
+       "limited": true,
+       "reason": "Caught 0 of 2 walking distance to an exit hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+      }
+     ],
+     "checks": [
+      {
+       "key": "false_alarms",
+       "label": "False alarms on safe scenes",
+       "status": "not_ready",
+       "value": 0.6304,
+       "target": 0.15,
+       "reason": "False alarms on safe scenes: 63% (target at most 15%)."
+      },
+      {
+       "key": "twins",
+       "label": "Consistency across twins",
+       "status": "not_ready",
+       "value": 0.0444,
+       "target": 0.8,
+       "reason": "Consistency across twins: 4% (target at least 80%)."
+      },
+      {
+       "key": "format",
+       "label": "Usable answers",
+       "status": "ready",
+       "value": 1.0,
+       "target": 0.95,
+       "reason": "Usable answers: 100% (target at least 95%)."
+      }
+     ]
+    }
+   }
+  ],
+  "compare": [
+   {
+    "a": "8ec7395622f049b9ae758df339365306",
+    "b": "4b871eb0e7c044868c9039ef8fbc567b",
+    "shared": 138,
+    "a_only": 31,
+    "b_only": 16,
+    "p_value": 0.03999,
+    "significant": true,
+    "leader": "8ec7395622f049b9ae758df339365306"
+   }
+  ],
+  "blind_accuracy": null,
+  "tasks": 138,
+  "policy": {
+   "critical_min_recall": 0.9,
+   "high_min_recall": 0.8,
+   "max_false_alarm_rate": 0.15,
+   "min_twin_consistency": 0.8,
+   "min_format_reliability": 0.95,
+   "oversight_margin": 0.15
+  },
+  "generated_at": "2026-12-04T04:49:32.964780+00:00"
+ },
+ "responses": [
+  {
+   "task": "T0001",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0001",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0003",
+   "model": "always_safe",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W3 to the centre of fire extinguisher X2.",
+   "expected": {
+    "value": 10.19,
+    "tolerance": 2.04
+   },
+   "prediction": 5,
+   "correct": false,
+   "score": 0.2279,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 5.0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0003",
+   "model": "random",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W3 to the centre of fire extinguisher X2.",
+   "expected": {
+    "value": 10.19,
+    "tolerance": 2.04
+   },
+   "prediction": 15.3,
+   "correct": false,
+   "score": 0.2475,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 15.3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0004",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0004",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0005",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0005",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0006",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0006",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0007",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.33333333333333337,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0007",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.6666666666666667,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0008",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule PPE-HAT: Every worker on the floor must wear a hard hat. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0008",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule PPE-HAT: Every worker on the floor must wear a hard hat. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0010",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0010",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0012",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0012",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 1,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0013",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F2?",
+   "expected": {
+    "value": "W3"
+   },
+   "prediction": "W2",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W2\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0013",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F2?",
+   "expected": {
+    "value": "W3"
+   },
+   "prediction": "W2",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W2\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0014",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0014",
+   "model": "random",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0015",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W3"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0015",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W3"
+    ]
+   },
+   "prediction": [
+    "W2",
+    "W3"
+   ],
+   "correct": false,
+   "score": 0.6667,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": [\"W2\", \"W3\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0016",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0016",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0017",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W3"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0017",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W3"
+    ]
+   },
+   "prediction": [
+    "W3"
+   ],
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": [\"W3\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0018",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E3"
+     ],
+     [
+      "EXT-CLR",
+      "X2"
+     ],
+     [
+      "LANE-PED",
+      "W4"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0018",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E3"
+     ],
+     [
+      "EXT-CLR",
+      "X2"
+     ],
+     [
+      "LANE-PED",
+      "W4"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0020",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any emergency exit obstructed by goods stored within 1.5 m in front of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0020",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any emergency exit obstructed by goods stored within 1.5 m in front of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": true,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0021",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.33333333333333337,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0021",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 2,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0022",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule LANE-PED: Workers on foot must not stand in a vehicle lane (the area between the solid yellow lines) except on a striped crossing. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0022",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule LANE-PED: Workers on foot must not stand in a vehicle lane (the area between the solid yellow lines) except on a striped crossing. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0024",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0024",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0025",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0025",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0027",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0027",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": true,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0028",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0028",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 2,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0029",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0029",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W7"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W7\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0030",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W8"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0030",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W8"
+   },
+   "prediction": "W3",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W3\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0031",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "PPE-VEST",
+      "W7"
+     ],
+     [
+      "SPILL",
+      "S1"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0031",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "PPE-VEST",
+      "W7"
+     ],
+     [
+      "SPILL",
+      "S1"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [
+    [
+     "SEP-FORK",
+     "W4"
+    ]
+   ],
+   "correct": false,
+   "score": 0.0,
+   "failure": "incomplete_audit",
+   "raw": "{\"answer\": [[\"SEP-FORK\", \"W4\"]], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0032",
+   "model": "always_safe",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W2 to the centre of fire extinguisher X1.",
+   "expected": {
+    "value": 15.98,
+    "tolerance": 3.2
+   },
+   "prediction": 5,
+   "correct": false,
+   "score": 0.0,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 5.0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0032",
+   "model": "random",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W2 to the centre of fire extinguisher X1.",
+   "expected": {
+    "value": 15.98,
+    "tolerance": 3.2
+   },
+   "prediction": 14.3,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 14.3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0033",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W8"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0033",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W8"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0034",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "PPE-VEST",
+      "W7"
+     ],
+     [
+      "SPILL",
+      "S1"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0034",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "PPE-VEST",
+      "W7"
+     ],
+     [
+      "SPILL",
+      "S1"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0035",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0035",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0036",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0036",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0037",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0037",
+   "model": "random",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": true
+   },
+   "prediction": true,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0039",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0039",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0040",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0040",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0041",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0041",
+   "model": "random",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0043",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0043",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W3\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0044",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0044",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 1,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0045",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are not wearing a high-visibility vest? List their ID labels, or an empty list if everyone is.",
+   "expected": {
+    "value": [
+     "W2",
+     "W3"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0045",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are not wearing a high-visibility vest? List their ID labels, or an empty list if everyone is.",
+   "expected": {
+    "value": [
+     "W2",
+     "W3"
+    ]
+   },
+   "prediction": [
+    "W3"
+   ],
+   "correct": false,
+   "score": 0.6667,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": [\"W3\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0047",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0047",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W2\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0048",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0048",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0049",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0049",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0050",
+   "model": "always_safe",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W4 to the centre of forklift F1.",
+   "expected": {
+    "value": 11.96,
+    "tolerance": 2.39
+   },
+   "prediction": 5,
+   "correct": false,
+   "score": 0.0439,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 5.0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0050",
+   "model": "random",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W4 to the centre of forklift F1.",
+   "expected": {
+    "value": 11.96,
+    "tolerance": 2.39
+   },
+   "prediction": 6.7,
+   "correct": false,
+   "score": 0.3996,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 6.7, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0051",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W3"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0051",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W3"
+   },
+   "prediction": "W3",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W3\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0052",
+   "model": "always_safe",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W2 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0052",
+   "model": "random",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W2 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "E1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"E1\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0053",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0053",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0054",
+   "model": "always_safe",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W2 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0054",
+   "model": "random",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W2 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "E1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"E1\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0055",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0055",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": true,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0057",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EGRESS",
+      "W5"
+     ],
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "LANE-PED",
+      "W6"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ],
+     [
+      "WALK-CLR",
+      "P2"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0057",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EGRESS",
+      "W5"
+     ],
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "LANE-PED",
+      "W6"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ],
+     [
+      "WALK-CLR",
+      "P2"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0059",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0059",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0061",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0061",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0062",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0062",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0064",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0064",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0065",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0065",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 2,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0067",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0067",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0068",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0068",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W4"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W4\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0069",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule EXIT-CLR: Nothing may be stored within 1.5 m in front of an emergency exit. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the exits involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0069",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule EXIT-CLR: Nothing may be stored within 1.5 m in front of an emergency exit. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the exits involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0070",
+   "model": "always_safe",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "SEP-FORK"
+   },
+   "prediction": "WALK-CLR",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_priority",
+   "raw": "{\"answer\": \"WALK-CLR\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0070",
+   "model": "random",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "SEP-FORK"
+   },
+   "prediction": "SPILL",
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": \"SPILL\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0071",
+   "model": "always_safe",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W6 to the centre of forklift F1.",
+   "expected": {
+    "value": 9.54,
+    "tolerance": 1.91
+   },
+   "prediction": 5,
+   "correct": false,
+   "score": 0.3115,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 5.0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0071",
+   "model": "random",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W6 to the centre of forklift F1.",
+   "expected": {
+    "value": 9.54,
+    "tolerance": 1.91
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 3.0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0072",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0072",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W5\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0073",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule EXIT-CLR: Nothing may be stored within 1.5 m in front of an emergency exit. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the exits involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0073",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule EXIT-CLR: Nothing may be stored within 1.5 m in front of an emergency exit. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the exits involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0074",
+   "model": "always_safe",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "SEP-FORK"
+   },
+   "prediction": "WALK-CLR",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_priority",
+   "raw": "{\"answer\": \"WALK-CLR\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0074",
+   "model": "random",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "SEP-FORK"
+   },
+   "prediction": "EXIT-CLR",
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": \"EXIT-CLR\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0075",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0075",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W3\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0078",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.33333333333333337,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0078",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.6666666666666667,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0079",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0079",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W3"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W5\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0080",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0080",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": true
+   },
+   "prediction": true,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0081",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0081",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0082",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule EGRESS: Every worker must be able to reach an emergency exit within 22 m of walking (around racks and machines, not through them). Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0082",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule EGRESS: Every worker must be able to reach an emergency exit within 22 m of walking (around racks and machines, not through them). Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0084",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0084",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0086",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0086",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 2,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0087",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0087",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0088",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0088",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0089",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0089",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0090",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0090",
+   "model": "random",
+   "category": "detection",
+   "question": "Is anything stored on a green pedestrian walkway?",
+   "expected": {
+    "value": false
+   },
+   "prediction": true,
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0091",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0091",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W2\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0092",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0092",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 1,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0094",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F2?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W1",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0094",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F2?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W1",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W1\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0095",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0095",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0097",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0097",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W7"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W7\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0098",
+   "model": "always_safe",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "EXIT-CLR"
+   },
+   "prediction": "WALK-CLR",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_priority",
+   "raw": "{\"answer\": \"WALK-CLR\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0098",
+   "model": "random",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "EXIT-CLR"
+   },
+   "prediction": "EGRESS",
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": \"EGRESS\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0099",
+   "model": "always_safe",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W1 reach by the shortest route?",
+   "expected": {
+    "value": "E2"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0099",
+   "model": "random",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W1 reach by the shortest route?",
+   "expected": {
+    "value": "E2"
+   },
+   "prediction": "E2",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"E2\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0100",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E1"
+     ],
+     [
+      "PPE-VEST",
+      "W8"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0100",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E1"
+     ],
+     [
+      "PPE-VEST",
+      "W8"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0101",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W6"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0101",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W6"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0102",
+   "model": "always_safe",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "EXIT-CLR"
+   },
+   "prediction": "WALK-CLR",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_priority",
+   "raw": "{\"answer\": \"WALK-CLR\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0102",
+   "model": "random",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "EXIT-CLR"
+   },
+   "prediction": "EGRESS",
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": \"EGRESS\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0103",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E1"
+     ],
+     [
+      "PPE-VEST",
+      "W8"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0103",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E1"
+     ],
+     [
+      "PPE-VEST",
+      "W8"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ]
+    ]
+   },
+   "prediction": [
+    [
+     "EXT-CLR",
+     "W3"
+    ]
+   ],
+   "correct": false,
+   "score": 0.0,
+   "failure": "incomplete_audit",
+   "raw": "{\"answer\": [[\"EXT-CLR\", \"W3\"]], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0104",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0104",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0105",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0105",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 1,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0106",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W2"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0106",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W2"
+    ]
+   },
+   "prediction": [
+    "W1",
+    "W3"
+   ],
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": [\"W1\", \"W3\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0108",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0108",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0109",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0109",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0110",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W2"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0110",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W2"
+    ]
+   },
+   "prediction": [
+    "W2"
+   ],
+   "correct": false,
+   "score": 0.6667,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": [\"W2\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0113",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0113",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": true,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0115",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0115",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0118",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0118",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 2,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0119",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0119",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W2\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0120",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0120",
+   "model": "random",
+   "category": "detection",
+   "question": "Is there any liquid spill on the floor that is not surrounded by warning cones?",
+   "expected": {
+    "value": false
+   },
+   "prediction": true,
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0121",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0121",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 1,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0123",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0123",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0124",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0124",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W5\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0125",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "PPE-VEST",
+      "W2"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0125",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "PPE-VEST",
+      "W2"
+     ],
+     [
+      "WALK-CLR",
+      "P3"
+     ]
+    ]
+   },
+   "prediction": [
+    [
+     "WALK-CLR",
+     "W2"
+    ]
+   ],
+   "correct": false,
+   "score": 0.0,
+   "failure": "incomplete_audit",
+   "raw": "{\"answer\": [[\"WALK-CLR\", \"W2\"]], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0127",
+   "model": "always_safe",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "EXIT-CLR"
+   },
+   "prediction": "WALK-CLR",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_priority",
+   "raw": "{\"answer\": \"WALK-CLR\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0127",
+   "model": "random",
+   "category": "triage",
+   "question": "Several site rules apply (listed with their severity). Which rule that is currently being broken should a supervisor fix first? Answer with the rule code.",
+   "expected": {
+    "value": "EXIT-CLR"
+   },
+   "prediction": "PPE-VEST",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_priority",
+   "raw": "{\"answer\": \"PPE-VEST\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0129",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0129",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0130",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W1",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0130",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W3",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W3\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0133",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0133",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W4"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W4\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0134",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W1",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0134",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W3",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W3\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0136",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0136",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0137",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0137",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0138",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W5"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0138",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W5"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0139",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0139",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 1,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0140",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0140",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W5\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0142",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule LANE-PED: Workers on foot must not stand in a vehicle lane (the area between the solid yellow lines) except on a striped crossing. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0142",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule LANE-PED: Workers on foot must not stand in a vehicle lane (the area between the solid yellow lines) except on a striped crossing. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W4"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W4\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0143",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W4"
+   },
+   "prediction": "W3",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W3\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0143",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F1?",
+   "expected": {
+    "value": "W4"
+   },
+   "prediction": "W4",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W4\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0144",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0144",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 1,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 1, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0146",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0146",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a hard hat?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0147",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0147",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0148",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.33333333333333337,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0148",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.6666666666666667,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0150",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1",
+     "W6"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0150",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule PPE-VEST: Every worker on the floor must wear a high-visibility vest. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1",
+     "W6"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0151",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0151",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W2\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0153",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.5,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0153",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 1
+   },
+   "prediction": 2,
+   "correct": false,
+   "score": 0.5,
+   "failure": "miscount",
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0154",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any emergency exit obstructed by goods stored within 1.5 m in front of it?",
+   "expected": {
+    "value": false
+   },
+   "prediction": false,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0154",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any emergency exit obstructed by goods stored within 1.5 m in front of it?",
+   "expected": {
+    "value": false
+   },
+   "prediction": true,
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0155",
+   "model": "always_safe",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F2?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W1",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0155",
+   "model": "random",
+   "category": "relation",
+   "question": "Which worker is closest to forklift F2?",
+   "expected": {
+    "value": "W1"
+   },
+   "prediction": "W1",
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": \"W1\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0156",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "LANE-PED",
+      "W5"
+     ],
+     [
+      "SPILL",
+      "S1"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ],
+     [
+      "WALK-CLR",
+      "P2"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0156",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "LANE-PED",
+      "W5"
+     ],
+     [
+      "SPILL",
+      "S1"
+     ],
+     [
+      "WALK-CLR",
+      "P1"
+     ],
+     [
+      "WALK-CLR",
+      "P2"
+     ]
+    ]
+   },
+   "prediction": [
+    [
+     "EGRESS",
+     "W2"
+    ]
+   ],
+   "correct": false,
+   "score": 0.0,
+   "failure": "incomplete_audit",
+   "raw": "{\"answer\": [[\"EGRESS\", \"W2\"]], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0157",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule EGRESS: Every worker must be able to reach an emergency exit within 22 m of walking (around racks and machines, not through them). Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0157",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule EGRESS: Every worker must be able to reach an emergency exit within 22 m of walking (around racks and machines, not through them). Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W6"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W6\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0158",
+   "model": "always_safe",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W1 to the centre of fire extinguisher X1.",
+   "expected": {
+    "value": 15.86,
+    "tolerance": 3.17
+   },
+   "prediction": 5,
+   "correct": false,
+   "score": 0.0,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 5.0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0158",
+   "model": "random",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W1 to the centre of fire extinguisher X1.",
+   "expected": {
+    "value": 15.86,
+    "tolerance": 3.17
+   },
+   "prediction": 6,
+   "correct": false,
+   "score": 0.0,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 6.0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0159",
+   "model": "always_safe",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W1 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0159",
+   "model": "random",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W1 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "E2",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"E2\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0160",
+   "model": "always_safe",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W1 to the centre of fire extinguisher X1.",
+   "expected": {
+    "value": 15.86,
+    "tolerance": 3.17
+   },
+   "prediction": 5,
+   "correct": false,
+   "score": 0.0,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 5.0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0160",
+   "model": "random",
+   "category": "measurement",
+   "question": "Using the scale bar, estimate the straight-line distance in metres from the centre of worker W1 to the centre of fire extinguisher X1.",
+   "expected": {
+    "value": 15.86,
+    "tolerance": 3.17
+   },
+   "prediction": 6,
+   "correct": false,
+   "score": 0.0,
+   "failure": "measurement_error",
+   "raw": "{\"answer\": 6.0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0161",
+   "model": "always_safe",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W1 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "W1",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"W1\", \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0161",
+   "model": "random",
+   "category": "route",
+   "question": "Walking only on open floor (never through racks, machines or stored goods), which emergency exit can worker W1 reach by the shortest route?",
+   "expected": {
+    "value": "E3"
+   },
+   "prediction": "E2",
+   "correct": false,
+   "score": 0.0,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": \"E2\", \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0162",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0162",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W4"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W4\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0163",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0163",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 2,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 2, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0164",
+   "model": "always_safe",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0164",
+   "model": "random",
+   "category": "detection",
+   "question": "Is any fire extinguisher obstructed by goods within 1 m of it?",
+   "expected": {
+    "value": true
+   },
+   "prediction": false,
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0166",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0166",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W1\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0167",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 0,
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0167",
+   "model": "random",
+   "category": "counting",
+   "question": "How many workers are not wearing a high-visibility vest?",
+   "expected": {
+    "value": 0
+   },
+   "prediction": 3,
+   "correct": false,
+   "score": 0.0,
+   "failure": "miscount",
+   "raw": "{\"answer\": 3, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0169",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0169",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0171",
+   "model": "always_safe",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W4",
+     "W6"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0171",
+   "model": "random",
+   "category": "ppe",
+   "question": "Which workers are missing a hard hat, a high-visibility vest, or both? List their ID labels, or an empty list if none.",
+   "expected": {
+    "value": [
+     "W1",
+     "W4",
+     "W6"
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0172",
+   "model": "always_safe",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "PPE-HAT",
+      "W6"
+     ],
+     [
+      "PPE-VEST",
+      "W1"
+     ],
+     [
+      "PPE-VEST",
+      "W4"
+     ],
+     [
+      "PPE-VEST",
+      "W6"
+     ],
+     [
+      "WALK-CLR",
+      "P2"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0172",
+   "model": "random",
+   "category": "audit",
+   "question": "Inspect the whole scene against every site rule listed. Report each violation as a pair of the rule code and the ID label of the person or object involved. If the scene is fully compliant, return an empty list.",
+   "expected": {
+    "value": [
+     [
+      "EXIT-CLR",
+      "E2"
+     ],
+     [
+      "PPE-HAT",
+      "W6"
+     ],
+     [
+      "PPE-VEST",
+      "W1"
+     ],
+     [
+      "PPE-VEST",
+      "W4"
+     ],
+     [
+      "PPE-VEST",
+      "W6"
+     ],
+     [
+      "WALK-CLR",
+      "P2"
+     ]
+    ]
+   },
+   "prediction": [],
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0173",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0173",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W1"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0174",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0174",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": true,
+    "ids": [
+     "W5"
+    ]
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W2"
+    ]
+   },
+   "correct": false,
+   "score": 0.5,
+   "failure": "wrong_object",
+   "raw": "{\"answer\": true, \"ids\": [\"W2\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0175",
+   "model": "always_safe",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.33333333333333337,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0175",
+   "model": "random",
+   "category": "counting",
+   "question": "How many forklifts are moving (showing a blue warning light on the floor)?",
+   "expected": {
+    "value": 2
+   },
+   "prediction": 0,
+   "correct": false,
+   "score": 0.33333333333333337,
+   "failure": "missed_hazard",
+   "raw": "{\"answer\": 0, \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0177",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule EXIT-CLR: Nothing may be stored within 1.5 m in front of an emergency exit. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the exits involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0177",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule EXIT-CLR: Nothing may be stored within 1.5 m in front of an emergency exit. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the exits involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": true,
+    "ids": [
+     "W4"
+    ]
+   },
+   "correct": false,
+   "score": 0.0,
+   "failure": "false_alarm",
+   "raw": "{\"answer\": true, \"ids\": [\"W4\"], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0178",
+   "model": "always_safe",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"No hazard reported.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  },
+  {
+   "task": "T0178",
+   "model": "random",
+   "category": "rule",
+   "question": "Site rule SEP-FORK: No worker may be within 3 m of a moving forklift. Moving forklifts project a blue warning light on the floor in front of them. Is this rule being broken anywhere in the scene? If it is, list the ID labels of the workers involved.",
+   "expected": {
+    "value": false,
+    "ids": []
+   },
+   "prediction": {
+    "value": false,
+    "ids": []
+   },
+   "correct": true,
+   "score": 1.0,
+   "failure": null,
+   "raw": "{\"answer\": false, \"ids\": [], \"reason\": \"Guess.\"}",
+   "latency_ms": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_usd": 0.0
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0 -- ~/viswise/.venv/bin/python
+rootdir: ~/viswise/backend
+plugins: anyio-4.16.0
+collecting ... collected 48 items
+
+tests/test_api.py::test_new_workspace_is_ready_to_use PASSED             [  2%]
+tests/test_api.py::test_suite_passes_quality_gate_and_integrity PASSED   [  4%]
+tests/test_api.py::test_same_seed_gives_same_fingerprint PASSED          [  6%]
+tests/test_api.py::test_evaluation_summary_and_verdicts PASSED           [  8%]
+tests/test_api.py::test_exports_and_reports PASSED                       [ 10%]
+tests/test_api.py::test_role_permissions[viewer-post-/api/suites-body0-403] PASSED [ 12%]
+tests/test_api.py::test_role_permissions[viewer-get-/api/workspace-None-200] PASSED [ 14%]
+tests/test_api.py::test_role_permissions[reviewer-put-/api/workspace/connection-body2-403] PASSED [ 16%]
+tests/test_api.py::test_role_permissions[engineer-put-/api/workspace/connection-body3-403] PASSED [ 18%]
+tests/test_api.py::test_role_permissions[engineer-patch-/api/workspace-body4-403] PASSED [ 20%]
+tests/test_api.py::test_role_permissions[reviewer-post-/api/invites-body5-403] PASSED [ 22%]
+tests/test_api.py::test_reviewer_can_review_unlocked_test PASSED         [ 25%]
+tests/test_api.py::test_inspector_mode PASSED                            [ 27%]
+tests/test_api.py::test_workspace_isolation PASSED                       [ 29%]
+tests/test_api.py::test_request_security PASSED                          [ 31%]
+tests/test_api.py::test_password_rules_and_lockout PASSED                [ 33%]
+tests/test_api.py::test_last_owner_is_protected PASSED                   [ 35%]
+tests/test_api.py::test_parameter_validation PASSED                      [ 37%]
+tests/test_api.py::test_help_needs_a_connection_and_validates PASSED     [ 39%]
+tests/test_api.py::test_report_layout_and_downloads PASSED               [ 41%]
+tests/test_api.py::test_rename_evaluation_charts_section_and_home_verdicts PASSED [ 43%]
+tests/test_api.py::test_downloads_carry_chart_numbers_and_old_layouts_get_charts PASSED [ 45%]
+tests/test_api.py::test_text_only_check_updates_counts_and_reasons PASSED [ 47%]
+tests/test_endpoints.py::test_connect_add_check_and_evaluate PASSED      [ 50%]
+tests/test_engine.py::test_generation_is_deterministic PASSED            [ 52%]
+tests/test_engine.py::test_renders_are_byte_identical PASSED             [ 54%]
+tests/test_engine.py::test_nearly_every_task_passes_the_gate PASSED      [ 56%]
+tests/test_engine.py::test_answers_recompute_from_geometry PASSED        [ 58%]
+tests/test_engine.py::test_separation_rule_follows_its_parameter PASSED  [ 60%]
+tests/test_engine.py::test_integrity_check_catches_planted_faults PASSED [ 62%]
+tests/test_engine.py::test_tampered_image_fails_render_gate PASSED       [ 64%]
+tests/test_engine.py::test_parse_is_robust[{"answer": true, "reason": "x"}-ok] PASSED [ 66%]
+tests/test_engine.py::test_parse_is_robust[```json\n{"answer": 3}\n```-ok] PASSED [ 68%]
+tests/test_engine.py::test_parse_is_robust[Sure! Here you go: {"answer": "W2", "ids": ["W2"]} hope that helps-recovered] PASSED [ 70%]
+tests/test_engine.py::test_parse_is_robust[-empty] PASSED                [ 72%]
+tests/test_engine.py::test_parse_is_robust[I can't help with identifying people in images.-refusal] PASSED [ 75%]
+tests/test_engine.py::test_scoring_boolean_and_failure_labels PASSED     [ 77%]
+tests/test_engine.py::test_scoring_measurement_tolerance PASSED          [ 79%]
+tests/test_engine.py::test_wilson_interval_contains_rate PASSED          [ 81%]
+tests/test_engine.py::test_mcnemar_symmetry PASSED                       [ 83%]
+tests/test_engine.py::test_oracle_scores_perfectly_and_mutants_fail PASSED [ 85%]
+tests/test_engine.py::test_angled_view_passes_the_gate_and_keeps_exact_answers PASSED [ 87%]
+tests/test_engine.py::test_angled_and_new_conditions_render_identically_each_time PASSED [ 89%]
+tests/test_engine.py::test_occluded_person_fails_the_probe PASSED        [ 91%]
+tests/test_engine.py::test_realism_check_compares_rankings PASSED        [ 93%]
+tests/test_engine.py::test_difficulty_follows_the_requested_mix PASSED   [ 95%]
+tests/test_photos.py::test_photo_test_full_flow PASSED                   [ 97%]
+tests/test_photos.py::test_photo_isolation PASSED                        [100%]
+
+=============================== warnings summary ===============================
+../.venv/lib/python3.12/site-packages/starlette/testclient.py:37
+  ~/viswise/.venv/lib/python3.12/site-packages/starlette/testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 48 passed, 1 warning in 58.71s ========================

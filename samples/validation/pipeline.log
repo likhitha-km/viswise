@@ -1,0 +1,113 @@
+
+== Creating a private workspace
+
+== Building test 'Warehouse standard' with 30 scenes (repeat code 20261203)
+  build: Waiting to start (0%)
+  build: Building scenes (2%)
+  build: Built 1 of 30 scenes (8%)
+  build: Built 3 of 30 scenes (13%)
+  build: Built 5 of 30 scenes (18%)
+  build: Built 7 of 30 scenes (24%)
+  build: Built 9 of 30 scenes (29%)
+  build: Built 10 of 30 scenes (32%)
+  build: Built 11 of 30 scenes (34%)
+  build: Built 12 of 30 scenes (37%)
+  build: Built 13 of 30 scenes (40%)
+  build: Built 15 of 30 scenes (45%)
+  build: Built 16 of 30 scenes (48%)
+  build: Built 17 of 30 scenes (50%)
+  build: Built 19 of 30 scenes (56%)
+  build: Built 21 of 30 scenes (61%)
+  build: Built 23 of 30 scenes (66%)
+  build: Built 24 of 30 scenes (69%)
+  build: Built 25 of 30 scenes (72%)
+  build: Built 27 of 30 scenes (77%)
+  build: Built 28 of 30 scenes (80%)
+  build: Built 29 of 30 scenes (82%)
+  build: Running the integrity check (93%)
+  build: Ready for review (100%)
+
+== Checking which tasks need the image (text-only model on Nebius AI Factory)
+  eyes check: Ready for review (100%)
+
+== Evaluating models
+  346 answers, estimated 0.00 USD
+  evaluation: queued (0%)
+  evaluation: completed (100%)
+
+== Writing outputs to ~/viswise/samples/warehouse
+  173 tasks, integrity 36/36, cost 0.0000 USD
+
+== Building test 'Loading dock' with 30 scenes (repeat code 20261204)
+  build: Waiting to start (0%)
+  build: Built 1 of 30 scenes (8%)
+  build: Built 3 of 30 scenes (13%)
+  build: Built 5 of 30 scenes (18%)
+  build: Built 7 of 30 scenes (24%)
+  build: Built 9 of 30 scenes (29%)
+  build: Built 11 of 30 scenes (34%)
+  build: Built 13 of 30 scenes (40%)
+  build: Built 15 of 30 scenes (45%)
+  build: Built 16 of 30 scenes (48%)
+  build: Built 18 of 30 scenes (53%)
+  build: Built 19 of 30 scenes (56%)
+  build: Built 20 of 30 scenes (58%)
+  build: Built 21 of 30 scenes (61%)
+  build: Built 22 of 30 scenes (64%)
+  build: Built 24 of 30 scenes (69%)
+  build: Built 25 of 30 scenes (72%)
+  build: Built 26 of 30 scenes (74%)
+  build: Built 28 of 30 scenes (80%)
+  build: Running the integrity check (93%)
+  build: Ready for review (100%)
+
+== Checking which tasks need the image (text-only model on Nebius AI Factory)
+  eyes check: Ready for review (100%)
+
+== Evaluating models
+  330 answers, estimated 0.00 USD
+  evaluation: queued (0%)
+  evaluation: completed (100%)
+
+== Writing outputs to ~/viswise/samples/dock
+  165 tasks, integrity 36/36, cost 0.0000 USD
+
+== Building test 'Production floor' with 30 scenes (repeat code 20261205)
+  build: Waiting to start (0%)
+  build: Built 1 of 30 scenes (8%)
+  build: Built 2 of 30 scenes (10%)
+  build: Built 4 of 30 scenes (16%)
+  build: Built 5 of 30 scenes (18%)
+  build: Built 6 of 30 scenes (21%)
+  build: Built 7 of 30 scenes (24%)
+  build: Built 8 of 30 scenes (26%)
+  build: Built 9 of 30 scenes (29%)
+  build: Built 10 of 30 scenes (32%)
+  build: Built 12 of 30 scenes (37%)
+  build: Built 13 of 30 scenes (40%)
+  build: Built 15 of 30 scenes (45%)
+  build: Built 16 of 30 scenes (48%)
+  build: Built 18 of 30 scenes (53%)
+  build: Built 19 of 30 scenes (56%)
+  build: Built 21 of 30 scenes (61%)
+  build: Built 22 of 30 scenes (64%)
+  build: Built 23 of 30 scenes (66%)
+  build: Built 26 of 30 scenes (74%)
+  build: Built 27 of 30 scenes (77%)
+  build: Built 28 of 30 scenes (80%)
+  build: Built 29 of 30 scenes (82%)
+  build: Running the integrity check (93%)
+  build: Ready for review (100%)
+
+== Checking which tasks need the image (text-only model on Nebius AI Factory)
+  eyes check: Ready for review (100%)
+
+== Evaluating models
+  356 answers, estimated 0.00 USD
+  evaluation: queued (0%)
+  evaluation: completed (100%)
+
+== Writing outputs to ~/viswise/samples/production
+  178 tasks, integrity 36/36, cost 0.0000 USD
+
+Done. Open ~/viswise/samples/README.md

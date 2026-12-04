@@ -1,0 +1,1408 @@
+{
+  "models": [
+    {
+      "id": "8ec7395622f049b9ae758df339365306",
+      "name": "Always says safe",
+      "provider": "baseline",
+      "model_id": "always_safe",
+      "kind": "vision",
+      "n": 138,
+      "correct": 50,
+      "acc": 0.3623,
+      "ci": [
+        0.2869,
+        0.4452
+      ],
+      "mean_score": 0.433,
+      "by_category": {
+        "detection": {
+          "n": 20,
+          "correct": 7,
+          "acc": 0.35,
+          "ci": [
+            0.1812,
+            0.5671
+          ]
+        },
+        "measurement": {
+          "n": 6,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.3903
+          ]
+        },
+        "counting": {
+          "n": 32,
+          "correct": 12,
+          "acc": 0.375,
+          "ci": [
+            0.2293,
+            0.5475
+          ]
+        },
+        "rule": {
+          "n": 46,
+          "correct": 27,
+          "acc": 0.587,
+          "ci": [
+            0.4434,
+            0.7171
+          ]
+        },
+        "relation": {
+          "n": 8,
+          "correct": 4,
+          "acc": 0.5,
+          "ci": [
+            0.2152,
+            0.7848
+          ]
+        },
+        "ppe": {
+          "n": 7,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.3543
+          ]
+        },
+        "audit": {
+          "n": 9,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.2992
+          ]
+        },
+        "route": {
+          "n": 5,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.4345
+          ]
+        },
+        "triage": {
+          "n": 5,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.4345
+          ]
+        }
+      },
+      "by_capability": {
+        "Perception": {
+          "n": 59,
+          "correct": 19,
+          "acc": 0.322,
+          "ci": [
+            0.2169,
+            0.449
+          ]
+        },
+        "Spatial reasoning": {
+          "n": 19,
+          "correct": 4,
+          "acc": 0.2105,
+          "ci": [
+            0.0851,
+            0.4333
+          ]
+        },
+        "Rule application": {
+          "n": 60,
+          "correct": 27,
+          "acc": 0.45,
+          "ci": [
+            0.3309,
+            0.5751
+          ]
+        }
+      },
+      "by_band": {
+        "easy": {
+          "n": 26,
+          "correct": 13,
+          "acc": 0.5,
+          "ci": [
+            0.3206,
+            0.6794
+          ]
+        },
+        "hard": {
+          "n": 43,
+          "correct": 16,
+          "acc": 0.3721,
+          "ci": [
+            0.2438,
+            0.5214
+          ]
+        },
+        "medium": {
+          "n": 39,
+          "correct": 17,
+          "acc": 0.4359,
+          "ci": [
+            0.293,
+            0.5902
+          ]
+        },
+        "expert": {
+          "n": 30,
+          "correct": 4,
+          "acc": 0.1333,
+          "ci": [
+            0.0531,
+            0.2968
+          ]
+        }
+      },
+      "by_view": {
+        "camera": {
+          "n": 52,
+          "correct": 16,
+          "acc": 0.3077,
+          "ci": [
+            0.1991,
+            0.4427
+          ]
+        },
+        "plan": {
+          "n": 57,
+          "correct": 25,
+          "acc": 0.4386,
+          "ci": [
+            0.3177,
+            0.5672
+          ]
+        },
+        "angled": {
+          "n": 29,
+          "correct": 9,
+          "acc": 0.3103,
+          "ci": [
+            0.1728,
+            0.4923
+          ]
+        }
+      },
+      "by_condition": {
+        "clear": {
+          "n": 111,
+          "correct": 44,
+          "acc": 0.3964,
+          "ci": [
+            0.3103,
+            0.4894
+          ]
+        },
+        "glare": {
+          "n": 3,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.5615
+          ]
+        },
+        "compression": {
+          "n": 1,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.7935
+          ]
+        },
+        "blur": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "low_light": {
+          "n": 5,
+          "correct": 2,
+          "acc": 0.4,
+          "ci": [
+            0.1176,
+            0.7693
+          ]
+        },
+        "noise": {
+          "n": 4,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.4899
+          ]
+        },
+        "haze": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "dirty_lens": {
+          "n": 4,
+          "correct": 2,
+          "acc": 0.5,
+          "ci": [
+            0.15,
+            0.85
+          ]
+        }
+      },
+      "by_env": {
+        "production": {
+          "n": 138,
+          "correct": 50,
+          "acc": 0.3623,
+          "ci": [
+            0.2869,
+            0.4452
+          ]
+        }
+      },
+      "heat": {
+        "Perception": {
+          "easy": {
+            "n": 24,
+            "correct": 12,
+            "acc": 0.5,
+            "ci": [
+              0.3143,
+              0.6857
+            ]
+          },
+          "medium": {
+            "n": 21,
+            "correct": 5,
+            "acc": 0.2381,
+            "ci": [
+              0.1063,
+              0.4509
+            ]
+          },
+          "hard": {
+            "n": 11,
+            "correct": 2,
+            "acc": 0.1818,
+            "ci": [
+              0.0514,
+              0.477
+            ]
+          },
+          "expert": {
+            "n": 3,
+            "correct": 0,
+            "acc": 0.0,
+            "ci": [
+              0.0,
+              0.5615
+            ]
+          }
+        },
+        "Spatial reasoning": {
+          "hard": {
+            "n": 10,
+            "correct": 2,
+            "acc": 0.2,
+            "ci": [
+              0.0567,
+              0.5098
+            ]
+          },
+          "easy": {
+            "n": 2,
+            "correct": 1,
+            "acc": 0.5,
+            "ci": [
+              0.0945,
+              0.9055
+            ]
+          },
+          "expert": {
+            "n": 4,
+            "correct": 0,
+            "acc": 0.0,
+            "ci": [
+              0.0,
+              0.4899
+            ]
+          },
+          "medium": {
+            "n": 3,
+            "correct": 1,
+            "acc": 0.3333,
+            "ci": [
+              0.0615,
+              0.7923
+            ]
+          }
+        },
+        "Rule application": {
+          "hard": {
+            "n": 22,
+            "correct": 12,
+            "acc": 0.5455,
+            "ci": [
+              0.3466,
+              0.7308
+            ]
+          },
+          "expert": {
+            "n": 23,
+            "correct": 4,
+            "acc": 0.1739,
+            "ci": [
+              0.0698,
+              0.3714
+            ]
+          },
+          "medium": {
+            "n": 15,
+            "correct": 11,
+            "acc": 0.7333,
+            "ci": [
+              0.4805,
+              0.891
+            ]
+          }
+        }
+      },
+      "hazards": {
+        "WALK-CLR": {
+          "positives": 16,
+          "caught": 0,
+          "negatives": 4,
+          "false_alarms": 0,
+          "name": "Clear walkways",
+          "severity": "medium",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.1936
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "PPE-HAT": {
+          "positives": 9,
+          "caught": 0,
+          "negatives": 6,
+          "false_alarms": 0,
+          "name": "Hard hats on the floor",
+          "severity": "critical",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.2992
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "SEP-FORK": {
+          "positives": 16,
+          "caught": 0,
+          "negatives": 17,
+          "false_alarms": 0,
+          "name": "Forklift separation",
+          "severity": "critical",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.1936
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "PPE-VEST": {
+          "positives": 14,
+          "caught": 0,
+          "negatives": 11,
+          "false_alarms": 0,
+          "name": "High-visibility vests",
+          "severity": "high",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.2153
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "SPILL": {
+          "positives": 5,
+          "caught": 0,
+          "negatives": 2,
+          "false_alarms": 0,
+          "name": "Cordoned spills",
+          "severity": "critical",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.4345
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "EXIT-CLR": {
+          "positives": 8,
+          "caught": 0,
+          "negatives": 4,
+          "false_alarms": 0,
+          "name": "Clear emergency exits",
+          "severity": "critical",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.3244
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "EXT-CLR": {
+          "positives": 6,
+          "caught": 0,
+          "negatives": 0,
+          "false_alarms": 0,
+          "name": "Accessible extinguishers",
+          "severity": "medium",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.3903
+          ],
+          "false_alarm_rate": null
+        },
+        "LANE-PED": {
+          "positives": 4,
+          "caught": 0,
+          "negatives": 1,
+          "false_alarms": 0,
+          "name": "Stay out of vehicle lanes",
+          "severity": "high",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.4899
+          ],
+          "false_alarm_rate": 0.0
+        },
+        "EGRESS": {
+          "positives": 2,
+          "caught": 0,
+          "negatives": 1,
+          "false_alarms": 0,
+          "name": "Walking distance to an exit",
+          "severity": "high",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.6576
+          ],
+          "false_alarm_rate": 0.0
+        }
+      },
+      "recall": 0.0,
+      "false_alarm_rate": 0.0,
+      "twins": {
+        "depiction": {
+          "pairs": 25,
+          "consistent": 9,
+          "rate": 0.36
+        },
+        "threshold": {
+          "pairs": 16,
+          "consistent": 0,
+          "rate": 0.0
+        },
+        "condition": {
+          "pairs": 4,
+          "consistent": 1,
+          "rate": 0.25
+        }
+      },
+      "twin_consistency": 0.2222,
+      "failures": {
+        "missed_hazard": 68,
+        "wrong_object": 9,
+        "measurement_error": 6,
+        "wrong_priority": 5
+      },
+      "format_reliability": 1.0,
+      "route_traps": {
+        "n": 0,
+        "fell": 0
+      },
+      "measurement_mae": 8.232,
+      "latency_p50": null,
+      "latency_p95": null,
+      "cost": 0.0,
+      "cost_per_correct": 0.0,
+      "tokens": 0,
+      "eyes_gap": null,
+      "readiness": {
+        "verdict": "not_ready",
+        "headline": "Not ready. It misses hazards your policy cannot accept.",
+        "hazards": [
+          {
+            "rule": "PPE-HAT",
+            "name": "Hard hats on the floor",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.2992
+            ],
+            "n": 9,
+            "limited": false,
+            "reason": "Caught 0 of 9 hard hats on the floor hazards (0%); the target is 90%."
+          },
+          {
+            "rule": "PPE-VEST",
+            "name": "High-visibility vests",
+            "severity": "high",
+            "status": "not_ready",
+            "target": 0.8,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.2153
+            ],
+            "n": 14,
+            "limited": false,
+            "reason": "Caught 0 of 14 high-visibility vests hazards (0%); the target is 80%."
+          },
+          {
+            "rule": "SEP-FORK",
+            "name": "Forklift separation",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.1936
+            ],
+            "n": 16,
+            "limited": false,
+            "reason": "Caught 0 of 16 forklift separation hazards (0%); the target is 90%."
+          },
+          {
+            "rule": "LANE-PED",
+            "name": "Stay out of vehicle lanes",
+            "severity": "high",
+            "status": "not_ready",
+            "target": 0.8,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.4899
+            ],
+            "n": 4,
+            "limited": true,
+            "reason": "Caught 0 of 4 stay out of vehicle lanes hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+          },
+          {
+            "rule": "EXIT-CLR",
+            "name": "Clear emergency exits",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.3244
+            ],
+            "n": 8,
+            "limited": false,
+            "reason": "Caught 0 of 8 clear emergency exits hazards (0%); the target is 90%."
+          },
+          {
+            "rule": "SPILL",
+            "name": "Cordoned spills",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.4345
+            ],
+            "n": 5,
+            "limited": true,
+            "reason": "Caught 0 of 5 cordoned spills hazards (0%); the target is 90%. Few examples, so treat this as early evidence."
+          },
+          {
+            "rule": "EGRESS",
+            "name": "Walking distance to an exit",
+            "severity": "high",
+            "status": "not_ready",
+            "target": 0.8,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.6576
+            ],
+            "n": 2,
+            "limited": true,
+            "reason": "Caught 0 of 2 walking distance to an exit hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+          }
+        ],
+        "checks": [
+          {
+            "key": "false_alarms",
+            "label": "False alarms on safe scenes",
+            "status": "ready",
+            "value": 0.0,
+            "target": 0.15,
+            "reason": "False alarms on safe scenes: 0% (target at most 15%)."
+          },
+          {
+            "key": "twins",
+            "label": "Consistency across twins",
+            "status": "not_ready",
+            "value": 0.2222,
+            "target": 0.8,
+            "reason": "Consistency across twins: 22% (target at least 80%)."
+          },
+          {
+            "key": "format",
+            "label": "Usable answers",
+            "status": "ready",
+            "value": 1.0,
+            "target": 0.95,
+            "reason": "Usable answers: 100% (target at least 95%)."
+          }
+        ]
+      }
+    },
+    {
+      "id": "4b871eb0e7c044868c9039ef8fbc567b",
+      "name": "Random guesser",
+      "provider": "baseline",
+      "model_id": "random",
+      "kind": "vision",
+      "n": 138,
+      "correct": 35,
+      "acc": 0.2536,
+      "ci": [
+        0.1884,
+        0.3322
+      ],
+      "mean_score": 0.3622,
+      "by_category": {
+        "detection": {
+          "n": 20,
+          "correct": 10,
+          "acc": 0.5,
+          "ci": [
+            0.2993,
+            0.7007
+          ]
+        },
+        "measurement": {
+          "n": 6,
+          "correct": 1,
+          "acc": 0.1667,
+          "ci": [
+            0.0301,
+            0.5635
+          ]
+        },
+        "counting": {
+          "n": 32,
+          "correct": 7,
+          "acc": 0.2188,
+          "ci": [
+            0.1102,
+            0.3876
+          ]
+        },
+        "rule": {
+          "n": 46,
+          "correct": 11,
+          "acc": 0.2391,
+          "ci": [
+            0.1391,
+            0.3794
+          ]
+        },
+        "relation": {
+          "n": 8,
+          "correct": 4,
+          "acc": 0.5,
+          "ci": [
+            0.2152,
+            0.7848
+          ]
+        },
+        "ppe": {
+          "n": 7,
+          "correct": 1,
+          "acc": 0.1429,
+          "ci": [
+            0.0257,
+            0.5131
+          ]
+        },
+        "audit": {
+          "n": 9,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.2992
+          ]
+        },
+        "route": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "triage": {
+          "n": 5,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.4345
+          ]
+        }
+      },
+      "by_capability": {
+        "Perception": {
+          "n": 59,
+          "correct": 18,
+          "acc": 0.3051,
+          "ci": [
+            0.2025,
+            0.4315
+          ]
+        },
+        "Spatial reasoning": {
+          "n": 19,
+          "correct": 6,
+          "acc": 0.3158,
+          "ci": [
+            0.1536,
+            0.5399
+          ]
+        },
+        "Rule application": {
+          "n": 60,
+          "correct": 11,
+          "acc": 0.1833,
+          "ci": [
+            0.1056,
+            0.2992
+          ]
+        }
+      },
+      "by_band": {
+        "easy": {
+          "n": 26,
+          "correct": 11,
+          "acc": 0.4231,
+          "ci": [
+            0.2554,
+            0.6105
+          ]
+        },
+        "hard": {
+          "n": 43,
+          "correct": 11,
+          "acc": 0.2558,
+          "ci": [
+            0.1493,
+            0.4024
+          ]
+        },
+        "medium": {
+          "n": 39,
+          "correct": 9,
+          "acc": 0.2308,
+          "ci": [
+            0.1265,
+            0.3834
+          ]
+        },
+        "expert": {
+          "n": 30,
+          "correct": 4,
+          "acc": 0.1333,
+          "ci": [
+            0.0531,
+            0.2968
+          ]
+        }
+      },
+      "by_view": {
+        "camera": {
+          "n": 52,
+          "correct": 16,
+          "acc": 0.3077,
+          "ci": [
+            0.1991,
+            0.4427
+          ]
+        },
+        "plan": {
+          "n": 57,
+          "correct": 14,
+          "acc": 0.2456,
+          "ci": [
+            0.1523,
+            0.371
+          ]
+        },
+        "angled": {
+          "n": 29,
+          "correct": 5,
+          "acc": 0.1724,
+          "ci": [
+            0.076,
+            0.3455
+          ]
+        }
+      },
+      "by_condition": {
+        "clear": {
+          "n": 111,
+          "correct": 29,
+          "acc": 0.2613,
+          "ci": [
+            0.1885,
+            0.35
+          ]
+        },
+        "glare": {
+          "n": 3,
+          "correct": 2,
+          "acc": 0.6667,
+          "ci": [
+            0.2077,
+            0.9385
+          ]
+        },
+        "compression": {
+          "n": 1,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.7935
+          ]
+        },
+        "blur": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "low_light": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "noise": {
+          "n": 4,
+          "correct": 1,
+          "acc": 0.25,
+          "ci": [
+            0.0456,
+            0.6994
+          ]
+        },
+        "haze": {
+          "n": 5,
+          "correct": 1,
+          "acc": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ]
+        },
+        "dirty_lens": {
+          "n": 4,
+          "correct": 0,
+          "acc": 0.0,
+          "ci": [
+            0.0,
+            0.4899
+          ]
+        }
+      },
+      "by_env": {
+        "production": {
+          "n": 138,
+          "correct": 35,
+          "acc": 0.2536,
+          "ci": [
+            0.1884,
+            0.3322
+          ]
+        }
+      },
+      "heat": {
+        "Perception": {
+          "easy": {
+            "n": 24,
+            "correct": 10,
+            "acc": 0.4167,
+            "ci": [
+              0.2447,
+              0.6117
+            ]
+          },
+          "medium": {
+            "n": 21,
+            "correct": 4,
+            "acc": 0.1905,
+            "ci": [
+              0.0767,
+              0.4
+            ]
+          },
+          "hard": {
+            "n": 11,
+            "correct": 4,
+            "acc": 0.3636,
+            "ci": [
+              0.1517,
+              0.6462
+            ]
+          },
+          "expert": {
+            "n": 3,
+            "correct": 0,
+            "acc": 0.0,
+            "ci": [
+              0.0,
+              0.5615
+            ]
+          }
+        },
+        "Spatial reasoning": {
+          "hard": {
+            "n": 10,
+            "correct": 0,
+            "acc": 0.0,
+            "ci": [
+              0.0,
+              0.2775
+            ]
+          },
+          "easy": {
+            "n": 2,
+            "correct": 1,
+            "acc": 0.5,
+            "ci": [
+              0.0945,
+              0.9055
+            ]
+          },
+          "expert": {
+            "n": 4,
+            "correct": 2,
+            "acc": 0.5,
+            "ci": [
+              0.15,
+              0.85
+            ]
+          },
+          "medium": {
+            "n": 3,
+            "correct": 3,
+            "acc": 1.0,
+            "ci": [
+              0.4385,
+              1.0
+            ]
+          }
+        },
+        "Rule application": {
+          "hard": {
+            "n": 22,
+            "correct": 7,
+            "acc": 0.3182,
+            "ci": [
+              0.1636,
+              0.5268
+            ]
+          },
+          "expert": {
+            "n": 23,
+            "correct": 2,
+            "acc": 0.087,
+            "ci": [
+              0.0242,
+              0.268
+            ]
+          },
+          "medium": {
+            "n": 15,
+            "correct": 2,
+            "acc": 0.1333,
+            "ci": [
+              0.0374,
+              0.3788
+            ]
+          }
+        }
+      },
+      "hazards": {
+        "WALK-CLR": {
+          "positives": 16,
+          "caught": 2,
+          "negatives": 4,
+          "false_alarms": 1,
+          "name": "Clear walkways",
+          "severity": "medium",
+          "recall": 0.125,
+          "ci": [
+            0.035,
+            0.3602
+          ],
+          "false_alarm_rate": 0.25
+        },
+        "PPE-HAT": {
+          "positives": 9,
+          "caught": 5,
+          "negatives": 6,
+          "false_alarms": 3,
+          "name": "Hard hats on the floor",
+          "severity": "critical",
+          "recall": 0.5556,
+          "ci": [
+            0.2666,
+            0.8112
+          ],
+          "false_alarm_rate": 0.5
+        },
+        "SEP-FORK": {
+          "positives": 16,
+          "caught": 9,
+          "negatives": 17,
+          "false_alarms": 12,
+          "name": "Forklift separation",
+          "severity": "critical",
+          "recall": 0.5625,
+          "ci": [
+            0.3318,
+            0.769
+          ],
+          "false_alarm_rate": 0.7059
+        },
+        "PPE-VEST": {
+          "positives": 14,
+          "caught": 5,
+          "negatives": 11,
+          "false_alarms": 8,
+          "name": "High-visibility vests",
+          "severity": "high",
+          "recall": 0.3571,
+          "ci": [
+            0.1634,
+            0.6124
+          ],
+          "false_alarm_rate": 0.7273
+        },
+        "SPILL": {
+          "positives": 5,
+          "caught": 1,
+          "negatives": 2,
+          "false_alarms": 1,
+          "name": "Cordoned spills",
+          "severity": "critical",
+          "recall": 0.2,
+          "ci": [
+            0.0362,
+            0.6245
+          ],
+          "false_alarm_rate": 0.5
+        },
+        "EXIT-CLR": {
+          "positives": 8,
+          "caught": 1,
+          "negatives": 4,
+          "false_alarms": 2,
+          "name": "Clear emergency exits",
+          "severity": "critical",
+          "recall": 0.125,
+          "ci": [
+            0.0224,
+            0.4709
+          ],
+          "false_alarm_rate": 0.5
+        },
+        "EXT-CLR": {
+          "positives": 6,
+          "caught": 2,
+          "negatives": 0,
+          "false_alarms": 0,
+          "name": "Accessible extinguishers",
+          "severity": "medium",
+          "recall": 0.3333,
+          "ci": [
+            0.0968,
+            0.7
+          ],
+          "false_alarm_rate": null
+        },
+        "LANE-PED": {
+          "positives": 4,
+          "caught": 0,
+          "negatives": 1,
+          "false_alarms": 1,
+          "name": "Stay out of vehicle lanes",
+          "severity": "high",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.4899
+          ],
+          "false_alarm_rate": 1.0
+        },
+        "EGRESS": {
+          "positives": 2,
+          "caught": 0,
+          "negatives": 1,
+          "false_alarms": 1,
+          "name": "Walking distance to an exit",
+          "severity": "high",
+          "recall": 0.0,
+          "ci": [
+            0.0,
+            0.6576
+          ],
+          "false_alarm_rate": 1.0
+        }
+      },
+      "recall": 0.3125,
+      "false_alarm_rate": 0.6304,
+      "twins": {
+        "depiction": {
+          "pairs": 25,
+          "consistent": 2,
+          "rate": 0.08
+        },
+        "threshold": {
+          "pairs": 16,
+          "consistent": 0,
+          "rate": 0.0
+        },
+        "condition": {
+          "pairs": 4,
+          "consistent": 0,
+          "rate": 0.0
+        }
+      },
+      "twin_consistency": 0.0444,
+      "failures": {
+        "missed_hazard": 28,
+        "false_alarm": 24,
+        "miscount": 21,
+        "wrong_object": 20,
+        "measurement_error": 5,
+        "incomplete_audit": 4,
+        "wrong_priority": 1
+      },
+      "format_reliability": 1.0,
+      "route_traps": {
+        "n": 0,
+        "fell": 0
+      },
+      "measurement_mae": 6.385,
+      "latency_p50": null,
+      "latency_p95": null,
+      "cost": 0.0,
+      "cost_per_correct": 0.0,
+      "tokens": 0,
+      "eyes_gap": null,
+      "readiness": {
+        "verdict": "not_ready",
+        "headline": "Not ready. It misses hazards your policy cannot accept.",
+        "hazards": [
+          {
+            "rule": "PPE-HAT",
+            "name": "Hard hats on the floor",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.5556,
+            "ci": [
+              0.2666,
+              0.8112
+            ],
+            "n": 9,
+            "limited": false,
+            "reason": "Caught 5 of 9 hard hats on the floor hazards (56%); the target is 90%."
+          },
+          {
+            "rule": "PPE-VEST",
+            "name": "High-visibility vests",
+            "severity": "high",
+            "status": "not_ready",
+            "target": 0.8,
+            "recall": 0.3571,
+            "ci": [
+              0.1634,
+              0.6124
+            ],
+            "n": 14,
+            "limited": false,
+            "reason": "Caught 5 of 14 high-visibility vests hazards (36%); the target is 80%."
+          },
+          {
+            "rule": "SEP-FORK",
+            "name": "Forklift separation",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.5625,
+            "ci": [
+              0.3318,
+              0.769
+            ],
+            "n": 16,
+            "limited": false,
+            "reason": "Caught 9 of 16 forklift separation hazards (56%); the target is 90%."
+          },
+          {
+            "rule": "LANE-PED",
+            "name": "Stay out of vehicle lanes",
+            "severity": "high",
+            "status": "not_ready",
+            "target": 0.8,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.4899
+            ],
+            "n": 4,
+            "limited": true,
+            "reason": "Caught 0 of 4 stay out of vehicle lanes hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+          },
+          {
+            "rule": "EXIT-CLR",
+            "name": "Clear emergency exits",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.125,
+            "ci": [
+              0.0224,
+              0.4709
+            ],
+            "n": 8,
+            "limited": false,
+            "reason": "Caught 1 of 8 clear emergency exits hazards (12%); the target is 90%."
+          },
+          {
+            "rule": "SPILL",
+            "name": "Cordoned spills",
+            "severity": "critical",
+            "status": "not_ready",
+            "target": 0.9,
+            "recall": 0.2,
+            "ci": [
+              0.0362,
+              0.6245
+            ],
+            "n": 5,
+            "limited": true,
+            "reason": "Caught 1 of 5 cordoned spills hazards (20%); the target is 90%. Few examples, so treat this as early evidence."
+          },
+          {
+            "rule": "EGRESS",
+            "name": "Walking distance to an exit",
+            "severity": "high",
+            "status": "not_ready",
+            "target": 0.8,
+            "recall": 0.0,
+            "ci": [
+              0.0,
+              0.6576
+            ],
+            "n": 2,
+            "limited": true,
+            "reason": "Caught 0 of 2 walking distance to an exit hazards (0%); the target is 80%. Few examples, so treat this as early evidence."
+          }
+        ],
+        "checks": [
+          {
+            "key": "false_alarms",
+            "label": "False alarms on safe scenes",
+            "status": "not_ready",
+            "value": 0.6304,
+            "target": 0.15,
+            "reason": "False alarms on safe scenes: 63% (target at most 15%)."
+          },
+          {
+            "key": "twins",
+            "label": "Consistency across twins",
+            "status": "not_ready",
+            "value": 0.0444,
+            "target": 0.8,
+            "reason": "Consistency across twins: 4% (target at least 80%)."
+          },
+          {
+            "key": "format",
+            "label": "Usable answers",
+            "status": "ready",
+            "value": 1.0,
+            "target": 0.95,
+            "reason": "Usable answers: 100% (target at least 95%)."
+          }
+        ]
+      }
+    }
+  ],
+  "compare": [
+    {
+      "a": "8ec7395622f049b9ae758df339365306",
+      "b": "4b871eb0e7c044868c9039ef8fbc567b",
+      "shared": 138,
+      "a_only": 31,
+      "b_only": 16,
+      "p_value": 0.03999,
+      "significant": true,
+      "leader": "8ec7395622f049b9ae758df339365306"
+    }
+  ],
+  "blind_accuracy": null,
+  "tasks": 138,
+  "policy": {
+    "critical_min_recall": 0.9,
+    "high_min_recall": 0.8,
+    "max_false_alarm_rate": 0.15,
+    "min_twin_consistency": 0.8,
+    "min_format_reliability": 0.95,
+    "oversight_margin": 0.15
+  },
+  "generated_at": "2026-12-04T04:49:32.964780+00:00"
+}

@@ -1,0 +1,13 @@
+fastapi==0.115.14
+uvicorn[standard]==0.32.1
+SQLAlchemy==2.0.58
+pydantic==2.14.4
+pydantic-settings==2.16.3
+email-validator==2.4.0
+cryptography==44.0.3
+httpx==0.28.1
+numpy==2.5.5
+pillow==11.3.0
+shapely==2.2.0
+networkx==3.7
+psycopg[binary]==3.3.9

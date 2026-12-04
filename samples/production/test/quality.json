@@ -1,0 +1,784 @@
+{
+  "quality": {
+    "gates": {
+      "scene": {
+        "name": "Scene integrity",
+        "description": "Every object sits inside the floor, nothing overlaps a solid object, and every label is unique.",
+        "passed": 178,
+        "total": 178
+      },
+      "render": {
+        "name": "Image matches the scene",
+        "description": "The image is re-drawn from the scene and compared, and pixel probes confirm each person and object looks the way the answer assumes.",
+        "passed": 178,
+        "total": 178
+      },
+      "labels": {
+        "name": "Labels readable",
+        "description": "Every label needed for the question is visible, inside the image and not covered by another label.",
+        "passed": 178,
+        "total": 178
+      },
+      "answerable": {
+        "name": "Answer re-derived",
+        "description": "The reference answer is computed again from the scene and must match exactly.",
+        "passed": 178,
+        "total": 178
+      },
+      "margin": {
+        "name": "No knife-edge cases",
+        "description": "No measured distance sits so close to a limit that a fair inspector could disagree.",
+        "passed": 178,
+        "total": 178
+      },
+      "unique": {
+        "name": "No duplicates",
+        "description": "No two tasks share the same question on the same image.",
+        "passed": 178,
+        "total": 178
+      }
+    },
+    "dataset": {
+      "balance": {
+        "ok": true,
+        "rows": [
+          {
+            "category": "detection",
+            "yes_share": 0.65,
+            "n": 20
+          },
+          {
+            "category": "rule",
+            "yes_share": 0.413,
+            "n": 46
+          }
+        ],
+        "detail": "Yes and no answers are balanced."
+      },
+      "twins": {
+        "ok": true,
+        "rows": [
+          {
+            "twin": "0-0-d",
+            "base": "0-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "1-0-t",
+            "base": "1-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "1-3-c",
+            "base": "1-3",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "2-0-d",
+            "base": "2-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "2-3-d",
+            "base": "2-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "4-1-c",
+            "base": "4-1",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "4-2-d",
+            "base": "4-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "4-3-d",
+            "base": "4-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "5-0-t",
+            "base": "5-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "5-2-d",
+            "base": "5-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "6-0-t",
+            "base": "6-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "6-1-c",
+            "base": "6-1",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "6-2-c",
+            "base": "6-2",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "6-3-d",
+            "base": "6-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "7-0-t",
+            "base": "7-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "7-1-c",
+            "base": "7-1",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "8-0-t",
+            "base": "8-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "8-3-d",
+            "base": "8-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "9-0-d",
+            "base": "9-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "9-1-c",
+            "base": "9-1",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "10-0-d",
+            "base": "10-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "10-2-d",
+            "base": "10-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "10-3-d",
+            "base": "10-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "11-0-t",
+            "base": "11-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "11-1-d",
+            "base": "11-1",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "11-2-d",
+            "base": "11-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "12-0-t",
+            "base": "12-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "13-1-d",
+            "base": "13-1",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "14-1-d",
+            "base": "14-1",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "14-2-d",
+            "base": "14-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "15-0-t",
+            "base": "15-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "15-2-d",
+            "base": "15-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "16-0-t",
+            "base": "16-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "16-1-c",
+            "base": "16-1",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "16-3-d",
+            "base": "16-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "17-0-t",
+            "base": "17-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "17-1-d",
+            "base": "17-1",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "17-2-d",
+            "base": "17-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "17-3-d",
+            "base": "17-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "18-0-d",
+            "base": "18-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "18-2-c",
+            "base": "18-2",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "18-3-d",
+            "base": "18-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "19-0-t",
+            "base": "19-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "20-2-d",
+            "base": "20-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "21-0-d",
+            "base": "21-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "21-1-d",
+            "base": "21-1",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "21-3-c",
+            "base": "21-3",
+            "kind": "condition",
+            "ok": true
+          },
+          {
+            "twin": "22-0-t",
+            "base": "22-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "23-0-d",
+            "base": "23-0",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "23-3-d",
+            "base": "23-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "24-0-t",
+            "base": "24-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "26-2-d",
+            "base": "26-2",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "26-3-d",
+            "base": "26-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "27-0-t",
+            "base": "27-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "27-1-d",
+            "base": "27-1",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "27-3-d",
+            "base": "27-3",
+            "kind": "depiction",
+            "ok": true
+          },
+          {
+            "twin": "28-0-t",
+            "base": "28-0",
+            "kind": "threshold",
+            "ok": true
+          },
+          {
+            "twin": "29-0-t",
+            "base": "29-0",
+            "kind": "threshold",
+            "ok": true
+          }
+        ],
+        "detail": "58 of 58 twins behave as designed."
+      },
+      "difficulty": {
+        "ok": true,
+        "requested": {
+          "easy": 25.0,
+          "medium": 35.0,
+          "hard": 25.0,
+          "expert": 15.0
+        },
+        "actual": {
+          "easy": 19.1,
+          "medium": 28.7,
+          "hard": 32.6,
+          "expert": 19.7
+        },
+        "detail": "Difficulty spread is close to the request."
+      }
+    },
+    "fail_reasons": []
+  },
+  "integrity": {
+    "total": 36,
+    "caught": 36,
+    "rate": 1.0,
+    "by_kind": [
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "total": 6,
+        "caught": 6
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "total": 6,
+        "caught": 6
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "total": 6,
+        "caught": 6
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "total": 6,
+        "caught": 6
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "total": 6,
+        "caught": 6
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "total": 6,
+        "caught": 6
+      }
+    ],
+    "results": [
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "task": "0-3",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "Stored answer differs from the answer re-derived from the scene."
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "task": "17-1",
+        "caught": true,
+        "gate": "render",
+        "detail": "Image does not match the scene it claims to show."
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "task": "26-2-d",
+        "caught": true,
+        "gate": "render",
+        "detail": "Stored image is damaged."
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "task": "1-0",
+        "caught": true,
+        "gate": "unique",
+        "detail": "Same question and image as an earlier task."
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "task": "0-0-d",
+        "caught": true,
+        "gate": "margin",
+        "detail": "W1 is too close to the SEP-FORK limit to judge fairly."
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "task": "27-1",
+        "caught": true,
+        "gate": "labels",
+        "detail": "Label W97 is missing from the image."
+      },
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "task": "16-0-t",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "Stored answer differs from the answer re-derived from the scene."
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "task": "18-2",
+        "caught": true,
+        "gate": "render",
+        "detail": "Image does not match the scene it claims to show."
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "task": "23-3-d",
+        "caught": true,
+        "gate": "render",
+        "detail": "Stored image is damaged."
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "task": "7-1-c",
+        "caught": true,
+        "gate": "unique",
+        "detail": "Same question and image as an earlier task."
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "task": "4-3-d",
+        "caught": true,
+        "gate": "margin",
+        "detail": "W1 is too close to the SEP-FORK limit to judge fairly."
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "task": "21-3-c",
+        "caught": true,
+        "gate": "labels",
+        "detail": "Label W97 is missing from the image."
+      },
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "task": "23-2",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "Stored answer differs from the answer re-derived from the scene."
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "task": "3-2",
+        "caught": true,
+        "gate": "render",
+        "detail": "Image does not match the scene it claims to show."
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "task": "26-3-d",
+        "caught": true,
+        "gate": "render",
+        "detail": "Stored image is damaged."
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "task": "10-3-d",
+        "caught": true,
+        "gate": "unique",
+        "detail": "Same question and image as an earlier task."
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "task": "6-2",
+        "caught": true,
+        "gate": "scene",
+        "detail": "W1 stands inside a solid object."
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "task": "23-1",
+        "caught": true,
+        "gate": "labels",
+        "detail": "Label W97 is missing from the image."
+      },
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "task": "1-1",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "Stored answer differs from the answer re-derived from the scene."
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "task": "16-3-d",
+        "caught": true,
+        "gate": "render",
+        "detail": "Image does not match the scene it claims to show."
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "task": "18-0",
+        "caught": true,
+        "gate": "render",
+        "detail": "Stored image is damaged."
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "task": "28-3",
+        "caught": true,
+        "gate": "unique",
+        "detail": "Same question and image as an earlier task."
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "task": "17-3",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "The answer cannot be derived unambiguously from the scene."
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "task": "14-1",
+        "caught": true,
+        "gate": "labels",
+        "detail": "Label W97 is missing from the image."
+      },
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "task": "9-0-d",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "Stored answer differs from the answer re-derived from the scene."
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "task": "14-3",
+        "caught": true,
+        "gate": "render",
+        "detail": "Image does not match the scene it claims to show."
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "task": "4-3",
+        "caught": true,
+        "gate": "render",
+        "detail": "Stored image is damaged."
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "task": "2-0",
+        "caught": true,
+        "gate": "unique",
+        "detail": "Same question and image as an earlier task."
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "task": "8-0",
+        "caught": true,
+        "gate": "margin",
+        "detail": "W1 is too close to the SEP-FORK limit to judge fairly."
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "task": "11-0-t",
+        "caught": true,
+        "gate": "labels",
+        "detail": "Label W97 is missing from the image."
+      },
+      {
+        "kind": "wrong_answer",
+        "label": "Reference answer changed",
+        "task": "13-1-d",
+        "caught": true,
+        "gate": "answerable",
+        "detail": "Stored answer differs from the answer re-derived from the scene."
+      },
+      {
+        "kind": "moved_object",
+        "label": "Object moved without redrawing the image",
+        "task": "27-1-d",
+        "caught": true,
+        "gate": "render",
+        "detail": "Image does not match the scene it claims to show."
+      },
+      {
+        "kind": "broken_image",
+        "label": "Image file damaged",
+        "task": "24-3",
+        "caught": true,
+        "gate": "render",
+        "detail": "Stored image is damaged."
+      },
+      {
+        "kind": "duplicate",
+        "label": "Task copied twice",
+        "task": "21-3",
+        "caught": true,
+        "gate": "unique",
+        "detail": "Same question and image as an earlier task."
+      },
+      {
+        "kind": "knife_edge",
+        "label": "Worker placed exactly on a limit",
+        "task": "16-1",
+        "caught": true,
+        "gate": "margin",
+        "detail": "W1 is too close to the SEP-FORK limit to judge fairly."
+      },
+      {
+        "kind": "ghost_reference",
+        "label": "Question names an object that does not exist",
+        "task": "4-2",
+        "caught": true,
+        "gate": "labels",
+        "detail": "Label W97 is missing from the image."
+      }
+    ]
+  },
+  "eyes": {
+    "status": "done",
+    "model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "total": 178,
+    "answered": 178,
+    "blind_accuracy": 0.416,
+    "by_category": {
+      "detection": 0.65,
+      "ppe": 0.767,
+      "measurement": 0.4,
+      "counting": 0.03,
+      "rule": 0.457,
+      "relation": 0.429,
+      "audit": 0.0,
+      "route": 0.545,
+      "triage": 0.0
+    },
+    "removed": 40,
+    "at": "2026-12-04T04:49:32.042587+00:00"
+  }
+}

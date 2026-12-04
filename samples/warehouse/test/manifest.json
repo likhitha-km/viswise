@@ -1,0 +1,122 @@
+{
+  "suite": "Warehouse standard sample",
+  "fingerprint": "71592b5f21989a47969d4e1d9f8f8a36b2206bd474b82058ac9753f54a8f2934",
+  "seed": 20261203,
+  "generator_version": "1.5.0",
+  "prompt_version": "p3",
+  "rulebook": {
+    "id": "3c565f69a2de447fa56389637ba0ffd4",
+    "name": "Warehouse standard",
+    "version": 1,
+    "rules": {
+      "PPE-HAT": {
+        "enabled": true,
+        "severity": "critical",
+        "params": {}
+      },
+      "PPE-VEST": {
+        "enabled": true,
+        "severity": "high",
+        "params": {}
+      },
+      "SEP-FORK": {
+        "enabled": true,
+        "severity": "critical",
+        "params": {
+          "distance": 3.0
+        }
+      },
+      "LANE-PED": {
+        "enabled": true,
+        "severity": "high",
+        "params": {}
+      },
+      "EXIT-CLR": {
+        "enabled": true,
+        "severity": "critical",
+        "params": {
+          "clearance": 1.5
+        }
+      },
+      "EXT-CLR": {
+        "enabled": true,
+        "severity": "medium",
+        "params": {
+          "clearance": 1.0
+        }
+      },
+      "WALK-CLR": {
+        "enabled": true,
+        "severity": "medium",
+        "params": {}
+      },
+      "SPILL": {
+        "enabled": true,
+        "severity": "high",
+        "params": {}
+      },
+      "EGRESS": {
+        "enabled": true,
+        "severity": "high",
+        "params": {
+          "max_distance": 24.0
+        }
+      }
+    },
+    "policy": {
+      "critical_min_recall": 0.9,
+      "high_min_recall": 0.8,
+      "max_false_alarm_rate": 0.15,
+      "min_twin_consistency": 0.8,
+      "min_format_reliability": 0.95,
+      "oversight_margin": 0.15
+    },
+    "template": "warehouse"
+  },
+  "config": {
+    "scenes": 30,
+    "questions_per_scene": 4,
+    "environments": [
+      "warehouse"
+    ],
+    "views": [
+      "camera",
+      "angled",
+      "plan"
+    ],
+    "conditions": [
+      "clear",
+      "low_light",
+      "glare",
+      "noise",
+      "blur",
+      "haze",
+      "dirty_lens",
+      "compression"
+    ],
+    "difficulty_mix": {
+      "easy": 25,
+      "medium": 35,
+      "hard": 25,
+      "expert": 15
+    },
+    "categories": [
+      "detection",
+      "counting",
+      "ppe",
+      "relation",
+      "measurement",
+      "rule",
+      "route",
+      "triage",
+      "audit"
+    ],
+    "twins": [
+      "threshold",
+      "condition",
+      "depiction"
+    ],
+    "twin_rate": 0.35
+  },
+  "tasks": 148
+}

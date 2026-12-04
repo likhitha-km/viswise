@@ -1,0 +1,1 @@
+(function(){var r=document.documentElement,p='light';try{p=localStorage.getItem('vs-theme')||'light';}catch(e){}if(p!=='dark'&&p!=='system')p='light';var d=p==='dark'||(p==='system'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);r.dataset.theme=d?'dark':'light';})();

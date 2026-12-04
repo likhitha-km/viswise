@@ -1,0 +1,57 @@
+# docker compose up --build        web app on http://localhost:8000 (demo workspace included)
+# docker compose run --rm pipeline headless pipeline, writes ./samples
+# docker compose run --rm tests    engine and API test suite
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: viswise
+      POSTGRES_PASSWORD: viswise
+      POSTGRES_DB: viswise
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U viswise"]
+      interval: 5s
+      retries: 20
+
+  app:
+    build: .
+    ports: ["8000:8000"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      VISWISE_DATABASE_URL: postgresql+psycopg://viswise:viswise@db:5432/viswise
+      VISWISE_EMBEDDED_WORKER: "false"
+      VISWISE_PUBLIC_BASE_URL: http://localhost:8000
+    volumes: [blobs:/data]
+    depends_on:
+      db: { condition: service_healthy }
+
+  worker:
+    build: .
+    command: ["python", "-m", "app.worker"]
+    env_file: [{ path: .env, required: false }]
+    environment:
+      VISWISE_DATABASE_URL: postgresql+psycopg://viswise:viswise@db:5432/viswise
+      VISWISE_DEMO_SEED: "false"
+    volumes: [blobs:/data]
+    depends_on:
+      db: { condition: service_healthy }
+      app: { condition: service_healthy }
+    deploy: { replicas: 2 }
+
+  pipeline:
+    build: .
+    profiles: [tools]
+    user: root
+    command: ["python", "-m", "app.cli", "pipeline", "--out", "/samples"]
+    env_file: [{ path: .env, required: false }]
+    volumes: ["./samples:/samples"]
+
+  tests:
+    build: .
+    profiles: [tools]
+    command: ["python", "-m", "pytest", "-q", "tests"]
+
+volumes:
+  pgdata:
+  blobs:
